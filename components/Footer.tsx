@@ -1,31 +1,45 @@
 import Link from 'next/link'
+import { ArrowUpRight, Mail } from 'lucide-react'
 import { site } from '@/lib/site'
 
 export default function Footer() {
   return (
-    <footer className="mt-20 bg-asili-dark text-white">
-      <div className="section-container grid gap-8 py-12 md:grid-cols-3">
+    <footer className="mt-0 bg-[#10251f] text-white">
+      <div className="section-container grid max-w-7xl gap-12 py-14 md:grid-cols-[1.25fr_0.75fr_0.75fr_0.85fr] md:py-16">
         <div>
-          <p className="text-lg font-bold text-asili-gold">Asili Tech</p>
-          <p className="mt-2 text-sm text-gray-200">
-            Financial tools and research for informal workers in Africa. Founded by {site.founder}.
-          </p>
+          <Link href="/" className="inline-flex items-center gap-3">
+            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-lg font-black tracking-tight text-[#173e31]">A.</span>
+            <span className="text-xl font-bold tracking-tight text-white">Asili Tech</span>
+          </Link>
+          <p className="mt-5 max-w-sm text-sm leading-7 text-white/65">Research-led digital infrastructure for a more visible, trusted and inclusive economy. Built in South Africa, with an Africa-first outlook.</p>
+          <a href={`mailto:${site.email}`} className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#e2bd70] hover:text-white"><Mail size={16} /> {site.email}</a>
         </div>
-        <div className="space-y-2 text-sm">
-          <p className="font-semibold text-asili-gold">Explore</p>
-          <Link href="/products" className="block hover:text-asili-gold">Products</Link>
-          <Link href="/research" className="block hover:text-asili-gold">Research</Link>
-          <Link href="/progress" className="block hover:text-asili-gold">Progress</Link>
-          <Link href="/blog" className="block hover:text-asili-gold">Blog</Link>
+        <div className="space-y-3 text-sm">
+          <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#e2bd70]">Explore</p>
+          <Link href="/about" className="block text-white/70 transition hover:text-white">About Asili Tech</Link>
+          <Link href="/products" className="block text-white/70 transition hover:text-white">Our products</Link>
+          <Link href="/research" className="block text-white/70 transition hover:text-white">Research</Link>
+          <Link href="/blog" className="block text-white/70 transition hover:text-white">Insights & journal</Link>
+          <Link href="/updates" className="block text-white/70 transition hover:text-white">Latest updates</Link>
         </div>
-        <div className="space-y-2 text-sm">
-          <p className="font-semibold text-asili-gold">Contact</p>
-          <a href={`mailto:${site.email}`} className="block hover:text-asili-gold">{site.email}</a>
-          <Link href="/collaborate" className="block hover:text-asili-gold">Work with us</Link>
+        <div className="space-y-3 text-sm">
+          <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#e2bd70]">Initiatives</p>
+          <Link href="/amka" className="block text-white/70 transition hover:text-white">AMKA Finance</Link>
+          <Link href="/skillvault" className="block text-white/70 transition hover:text-white">SkillVault</Link>
+          <Link href="/progress" className="block text-white/70 transition hover:text-white">Our progress</Link>
+          <Link href="/collaborate" className="block text-white/70 transition hover:text-white">Collaborate</Link>
+        </div>
+        <div>
+          <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#e2bd70]">Our commitment</p>
+          <p className="text-sm leading-7 text-white/65">We build carefully, communicate product status honestly and treat privacy, security and user agency as essential foundations.</p>
+          <Link href="/about" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#e2bd70]">How we work <ArrowUpRight size={15} /></Link>
         </div>
       </div>
-      <div className="border-t border-asili-green py-4 text-center text-xs text-gray-300">
-        © {new Date().getFullYear()} Asili Tech. All rights reserved.
+      <div className="border-t border-white/10">
+        <div className="section-container flex max-w-7xl flex-col gap-2 py-5 text-xs text-white/45 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} Asili Tech. All rights reserved.</p>
+          <p>Johannesburg, South Africa · Africa-first ambition</p>
+        </div>
       </div>
     </footer>
   )

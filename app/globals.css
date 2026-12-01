@@ -5,33 +5,55 @@
 @layer base {
   :root {
     color-scheme: light;
+    --asili-ink: #10251f;
+    --asili-green: #1d5946;
+    --asili-gold: #d6a84f;
+    --asili-paper: #f7f5ef;
   }
 
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    background: white;
   }
 
   body {
     @apply bg-white text-asili-dark antialiased;
+    font-feature-settings: "ss01" on, "cv11" on;
+    text-rendering: optimizeLegibility;
   }
 
-  h1, h2, h3 {
+  h1, h2, h3, h4 {
     @apply font-bold text-asili-dark;
+    letter-spacing: -0.025em;
   }
 
-  h1 { @apply text-4xl md:text-5xl leading-tight; }
-  h2 { @apply text-3xl md:text-4xl; }
-  h3 { @apply text-xl md:text-2xl; }
+  h1 { @apply leading-[1.08]; }
+  h2 { @apply leading-[1.15]; }
+  p { text-wrap: pretty; }
 
   ::selection {
-    background: #D4A03F;
-    color: #1A5542;
+    background: #d6a84f;
+    color: #10251f;
+  }
+
+  :focus-visible {
+    outline: 3px solid #d6a84f;
+    outline-offset: 3px;
+  }
+
+  img {
+    height: auto;
   }
 }
 
 @layer components {
   .section-container {
-    @apply mx-auto max-w-5xl px-4 sm:px-6 lg:px-8;
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase tracking-[0.2em];
   }
 
   .btn-primary {
@@ -39,11 +61,11 @@
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center rounded-full border-2 border-asili-green px-6 py-3 font-semibold text-asili-green transition duration-200 hover:bg-asili-green hover:text-white;
+    @apply inline-flex items-center justify-center rounded-full border border-asili-green px-6 py-3 font-semibold text-asili-green transition duration-200 hover:bg-asili-green hover:text-white;
   }
 
   .card {
-    @apply rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition duration-300 hover:shadow-lg;
+    @apply rounded-2xl border border-[#e9e5dc] bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-lg;
   }
 
   .badge {
@@ -51,15 +73,12 @@
   }
 
   .prose-body p {
-    @apply mb-5 leading-relaxed text-gray-700;
+    @apply mb-5 leading-8 text-gray-700;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
+  html { scroll-behavior: auto; }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

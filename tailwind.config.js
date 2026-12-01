@@ -1,16 +1,19 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'],
+  content: ['./app/**/*.{js,ts,jsx,tsx}', './components/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
       colors: {
         asili: {
-          dark: '#1A5542',
-          green: '#1F6B52',
-          light: '#3E8A6E',
-          gold: '#D4A03F',
-          cream: '#F7F4EC',
+          dark: '#10251F',
+          green: '#1D5946',
+          light: '#3B8066',
+          gold: '#D6A84F',
+          cream: '#F5F1E7',
         },
+      },
+      boxShadow: {
+        soft: '0 12px 36px rgba(16, 37, 31, 0.07)',
       },
     },
   },
