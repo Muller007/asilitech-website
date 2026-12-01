@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="title desc">
+  <title id="title">Asili Tech</title>
+  <desc id="desc">A precise geometric A symbol in forest green with a gold connecting line, paired with the Asili Tech wordmark.</desc>
+  <g transform="translate(8 8)">
+    <path d="M12 128 65 14h25l56 114h-29L78 48 41 128z" fill="#123f31"/>
+    <path d="M27 91c25-23 55-42 91-57" fill="none" stroke="#c89a3c" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="121" cy="33" r="5.5" fill="#c89a3c"/>
+    <path d="M48 99h54" stroke="#123f31" stroke-width="9" stroke-linecap="square"/>
+  </g>
+  <path d="M180 25v100" stroke="#d8c69e" stroke-width="2"/>
+  <text x="211" y="83" fill="#123f31" font-family="Inter, Avenir Next, Helvetica, Arial, sans-serif" font-size="61" font-weight="750" letter-spacing="1.5">ASILI</text>
+  <text x="215" y="119" fill="#a87925" font-family="Inter, Avenir Next, Helvetica, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="10">TECH</text>
+</svg>

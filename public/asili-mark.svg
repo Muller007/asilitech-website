@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" role="img" aria-labelledby="title">
+  <title id="title">Asili Tech symbol</title>
+  <path d="M10 137 65 13h28l57 124h-33L79 51 43 137z" fill="#123f31"/>
+  <path d="M24 96c27-25 58-45 96-61" fill="none" stroke="#c89a3c" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="122" cy="34" r="7" fill="#c89a3c"/>
+  <path d="M48 108h62" stroke="#123f31" stroke-width="12" stroke-linecap="square"/>
+</svg>

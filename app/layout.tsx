@@ -11,13 +11,14 @@ export const metadata: Metadata = {
   },
   description: 'Asili Tech is an Africa-first technology and research venture exploring trusted digital infrastructure for financial visibility, professional identity and economic participation.',
   applicationName: 'Asili Tech',
+  icons: { icon: '/icon.svg', shortcut: '/icon.svg' },
   openGraph: {
     title: 'Asili Tech | Digital infrastructure for economic participation',
     description: 'Research-led technology for financial visibility, professional identity and trusted economic participation.',
     url: 'https://asilitech.com',
     siteName: 'Asili Tech',
     type: 'website',
-    images: [{ url: '/logo.png', width: 526, height: 526, alt: 'Asili Tech' }],
+    images: [{ url: '/asili-logo.svg', width: 620, height: 150, alt: 'Asili Tech' }],
   },
   twitter: {
     card: 'summary_large_image',
