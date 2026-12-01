@@ -6,5 +6,5 @@ export const site = {
   founder: 'Kwanele Mlalazi',
   amkaWhatsAppUrl: '',
   skillVaultUrl: '',
-  lastUpdated: 'November 2026',
+  lastUpdated: 'December 2026',
 }
