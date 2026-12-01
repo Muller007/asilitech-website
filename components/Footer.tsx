@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight, Mail } from 'lucide-react'
 import { site } from '@/lib/site'
@@ -8,7 +9,7 @@ export default function Footer() {
       <div className="section-container grid max-w-7xl gap-12 py-14 md:grid-cols-[1.25fr_0.75fr_0.75fr_0.85fr] md:py-16">
         <div>
           <Link href="/" className="inline-flex items-center gap-3">
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-lg font-black tracking-tight text-[#173e31]">A.</span>
+            <Image src="/asili-mark.svg" alt="" width={48} height={48} className="h-12 w-12 rounded-xl bg-white p-1" />
             <span className="text-xl font-bold tracking-tight text-white">Asili Tech</span>
           </Link>
           <p className="mt-5 max-w-sm text-sm leading-7 text-white/65">Research-led digital infrastructure for a more visible, trusted and inclusive economy. Built in South Africa, with an Africa-first outlook.</p>
