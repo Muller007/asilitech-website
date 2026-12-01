@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" role="img" aria-labelledby="title">
   <title id="title">Asili Tech symbol</title>
-  <defs><linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14543d"/><stop offset="1" stop-color="#082d22"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b97812"/><stop offset=".55" stop-color="#e5b84e"/><stop offset="1" stop-color="#c58a24"/></linearGradient></defs>
-  <path d="M15 132 70 14h38l58 118h-42L90 55l-34 77z" fill="url(#green)"/>
-  <path d="M7 96c42-48 96-66 155-65" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
-  <path d="M14 110c39-18 83-37 132-73" fill="none" stroke="#e5b84e" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="151" cy="31" r="8" fill="#d9a43b"/>
+  <path d="M10 137 65 13h28l57 124h-33L79 51 43 137z" fill="#123f31"/>
+  <path d="M24 96c27-25 58-45 96-61" fill="none" stroke="#c89a3c" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="122" cy="34" r="7" fill="#c89a3c"/>
+  <path d="M48 108h62" stroke="#123f31" stroke-width="12" stroke-linecap="square"/>
 </svg>
