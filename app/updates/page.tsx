@@ -47,7 +47,7 @@ export default async function UpdatesPage() {
               <p className="text-xs font-bold uppercase tracking-wider text-emerald-700">AMKA · Financial clarity</p>
               <h3 className="mt-2 text-xl font-semibold text-slate-950">Make business numbers easier to understand.</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">Research explores how people can move from recording money to understanding sales, costs, cash flow and decisions.</p>
-              <Link href="/products/amka" className="mt-4 inline-flex text-sm font-semibold text-emerald-700 hover:underline">Explore AMKA →</Link>
+              <Link href="/amka" className="mt-4 inline-flex text-sm font-semibold text-emerald-700 hover:underline">Explore AMKA →</Link>
             </div>
           </article>
           <article className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
@@ -58,7 +58,7 @@ export default async function UpdatesPage() {
               <p className="text-xs font-bold uppercase tracking-wider text-blue-700">SkillVault · Skills and trust</p>
               <h3 className="mt-2 text-xl font-semibold text-slate-950">Make practical skills easier to recognise.</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">A separate research direction investigates how workers demonstrate experience, completed work and reliability. Note 003 does not claim to validate this product.</p>
-              <Link href="/products/skillvault" className="mt-4 inline-flex text-sm font-semibold text-blue-700 hover:underline">Explore SkillVault →</Link>
+              <Link href="/skillvault" className="mt-4 inline-flex text-sm font-semibold text-blue-700 hover:underline">Explore SkillVault →</Link>
             </div>
           </article>
         </div>
