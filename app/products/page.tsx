@@ -16,7 +16,7 @@ export default function Products() {
         <div className="section-container relative max-w-7xl py-16 md:py-24">
           <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-asili-gold">Our products</p>
           <h1 className="max-w-4xl text-4xl font-semibold leading-tight tracking-tight text-white md:text-6xl">Tools for the way people really work and earn.</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75">Two distinct product initiatives. One shared ambition: make financial lives easier to understand and professional capabilities easier to recognise.</p>
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75">Three connected product initiatives. One shared ambition: make financial lives easier to understand, professional capabilities easier to recognise and economic opportunities easier to discover.</p>
         </div>
       </section>
 
@@ -106,6 +106,32 @@ export default function Products() {
               <p className="mt-4 border-t border-amber-100 pt-3 text-[11px] leading-5 text-gray-500">A planned product direction—not a live feature set or a guarantee of work, verification or outcomes.</p>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-4"><Link href="/skillvault" className="inline-flex w-fit items-center gap-2 rounded-full bg-asili-green px-6 py-3 font-bold text-white transition hover:bg-asili-dark">Explore SkillVault <ArrowRight size={17} /></Link><a href={`mailto:${site.email}?subject=SkillVault%20pilot%20interest`} className="inline-flex w-fit items-center gap-2 font-semibold text-asili-green hover:text-asili-dark">Express pilot interest <ArrowRight size={17} /></a></div>
+          </div>
+        </article>
+        <article className="grid overflow-hidden rounded-[2rem] border border-gray-200 bg-white shadow-sm md:grid-cols-2">
+          <div className="relative flex min-h-[300px] items-center justify-center overflow-hidden bg-[radial-gradient(circle_at_78%_18%,rgba(214,168,79,0.3),transparent_35%),linear-gradient(135deg,#173e31,#10251f)] md:min-h-[480px]">
+            <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.18) 1px, transparent 1px)', backgroundSize: '42px 42px' }} />
+            <div className="relative flex h-32 w-32 items-center justify-center rounded-[2.25rem] border border-white/20 bg-white/10 text-asili-gold shadow-2xl"><Briefcase size={58} strokeWidth={1.4} /></div>
+            <p className="absolute bottom-6 left-6 rounded-full bg-white/90 px-4 py-2 text-xs font-bold uppercase tracking-wider text-asili-green">Business opportunity discovery</p>
+          </div>
+          <div className="flex flex-col justify-center p-8 md:p-12">
+            <div className="flex flex-wrap items-center gap-3"><span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">Research & early development</span><span className="text-xs font-semibold uppercase tracking-wider text-gray-400">03 / ASILI OPPORTUNITIES</span></div>
+            <h2 className="mt-5 text-3xl font-bold tracking-tight md:text-4xl">Asili Opportunities</h2>
+            <p className="mt-5 leading-8 text-gray-600">Asili Opportunities is a discovery platform being developed to help small and micro businesses find relevant funding, procurement opportunities and business support. The aim is to reduce the effort spent searching across disconnected sources and make important information easier to assess.</p>
+            <p className="mt-4 leading-8 text-gray-600">The product direction centres on open browsing, transparent rule-based matching and clear listing information: who provides the opportunity, who may qualify, key dates, source links and when the information was last checked.</p>
+            <p className="mt-4 leading-8 text-gray-600">The first research and validation focus is South African small and micro businesses. Listings will only be presented as verified when their source and current status have been checked. The platform will not guarantee eligibility, funding, contracts or application outcomes.</p>
+            <div className="mt-7 flex items-center gap-3 text-sm text-asili-green"><Briefcase size={19} /><span className="font-semibold">Funding, procurement and business support discovery</span></div>
+            <div className="mt-7 rounded-2xl border border-amber-100 bg-[#fbf8ef] p-5 md:p-6">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-asili-green">The Asili Opportunities idea</p>
+              <p className="mt-2 text-sm leading-6 text-gray-600">Find an opportunity, understand its requirements and follow the original source to take the next step.</p>
+              <div className="mt-5 grid grid-cols-3 gap-2 text-center">
+                <div className="rounded-xl bg-white p-3 shadow-sm"><p className="text-xs font-bold text-gray-800">Discover</p><p className="mt-1 text-[10px] leading-4 text-gray-500">Relevant opportunities</p></div>
+                <div className="rounded-xl bg-white p-3 shadow-sm"><p className="text-xs font-bold text-gray-800">Assess</p><p className="mt-1 text-[10px] leading-4 text-gray-500">Eligibility & dates</p></div>
+                <div className="rounded-xl bg-white p-3 shadow-sm"><p className="text-xs font-bold text-gray-800">Act</p><p className="mt-1 text-[10px] leading-4 text-gray-500">Visit source provider</p></div>
+              </div>
+              <p className="mt-4 border-t border-amber-100 pt-3 text-[11px] leading-5 text-gray-500">A planned product direction. It is not yet a live directory of verified opportunities.</p>
+            </div>
+            <div className="mt-8 flex flex-wrap items-center gap-4"><Link href="/opportunities" className="inline-flex w-fit items-center gap-2 rounded-full bg-asili-green px-6 py-3 font-bold text-white transition hover:bg-asili-dark">Explore the concept <ArrowRight size={17} /></Link><a href={`mailto:${site.email}?subject=Asili%20Opportunities%20research`} className="inline-flex w-fit items-center gap-2 font-semibold text-asili-green hover:text-asili-dark">Share your business experience <ArrowRight size={17} /></a></div>
           </div>
         </article>
       </section>
