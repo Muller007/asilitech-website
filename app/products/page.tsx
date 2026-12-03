@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRight, ShieldCheck, Wallet, Users } from 'lucide-react'
+import { ArrowRight, Briefcase, ShieldCheck, Wallet, Users } from 'lucide-react'
 import { site } from '@/lib/site'
 
 export const metadata = {
