@@ -24,7 +24,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-[#eae7df] bg-white/95 shadow-[0_4px_24px_rgba(20,40,32,0.04)] backdrop-blur-xl">
       <div className="section-container flex min-h-[78px] max-w-7xl items-center justify-between gap-5 py-3">
         <Link href="/" aria-label="Asili Tech home" className="flex shrink-0 items-center gap-3" onClick={() => setOpen(false)}>
-          <Image src="/logo.png" alt="Asili Tech" width={220} height={72} priority className="h-12 w-auto max-w-[175px] object-contain md:h-[54px] md:max-w-[205px]" />
+          <Image src="/logo.png" alt="Asili Tech" width={220} height={72} priority className="h-14 w-auto max-w-[205px] object-contain saturate-[1.3] contrast-[1.08] md:h-16 md:max-w-[240px]" />
           <span className="hidden border-l border-[#e5e1d7] pl-3 text-[9px] font-bold uppercase leading-4 tracking-[0.18em] text-[#718078] xl:block">Technology for<br />economic participation</span>
         </Link>
         <nav aria-label="Main navigation" className="hidden items-center gap-5 lg:flex xl:gap-7">
