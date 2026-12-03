@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight, ArrowUpRight, BadgeCheck, Briefcase, BookOpen, Search, ShieldCheck } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BadgeCheck, Briefcase, BookOpen, Search, ShieldCheck, Users } from 'lucide-react'
 import { site } from '@/lib/site'
 
 export const metadata = {
@@ -39,7 +39,7 @@ export default function OpportunitiesPage() {
           <div className="relative">
             <div className="absolute -inset-4 rounded-[2rem] border border-asili-gold/25" />
             <div className="relative overflow-hidden rounded-[1.7rem] border border-white/10 bg-white/[0.06] p-6 shadow-2xl md:p-8">
-              <div className="flex items-center justify-between border-b border-white/10 pb-5"><div><p className="text-xs font-bold uppercase tracking-[0.16em] text-asili-gold">A simpler discovery journey</p><h2 className="mt-2 text-xl font-bold text-white">From search to next step</h2></div><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 text-asili-gold"><SearchCheck size={25} /></div></div>
+              <div className="flex items-center justify-between border-b border-white/10 pb-5"><div><p className="text-xs font-bold uppercase tracking-[0.16em] text-asili-gold">A simpler discovery journey</p><h2 className="mt-2 text-xl font-bold text-white">From search to next step</h2></div><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 text-asili-gold"><Search size={25} /></div></div>
               <div className="mt-6 space-y-4">
                 {[
                   ['01', 'Discover', 'Browse funding, procurement and support opportunities.'],
