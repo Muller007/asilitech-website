@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight, ArrowUpRight, BadgeCheck, BriefcaseBusiness, CalendarClock, FileSearch, Handshake, SearchCheck, ShieldCheck } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BadgeCheck, Briefcase, BookOpen, Search, ShieldCheck } from 'lucide-react'
 import { site } from '@/lib/site'
 
 export const metadata = {
@@ -8,13 +8,13 @@ export const metadata = {
 }
 
 const opportunityTypes = [
-  { icon: BriefcaseBusiness, title: 'Funding', body: 'Discover grants, finance programmes and other funding opportunities, with clear information about providers and eligibility.' },
-  { icon: FileSearch, title: 'Procurement', body: 'Find public and private procurement opportunities and understand the requirements and important dates before applying.' },
-  { icon: Handshake, title: 'Business support', body: 'Explore practical support such as mentorship, training, incubation and business development programmes.' },
+  { icon: Briefcase, title: 'Funding', body: 'Discover grants, finance programmes and other funding opportunities, with clear information about providers and eligibility.' },
+  { icon: BookOpen, title: 'Procurement', body: 'Find public and private procurement opportunities and understand the requirements and important dates before applying.' },
+  { icon: Users, title: 'Business support', body: 'Explore practical support such as mentorship, training, incubation and business development programmes.' },
 ]
 
 const principles = [
-  { icon: SearchCheck, title: 'Relevant discovery', body: 'A focused way to explore opportunities by business context, location and stated requirements.' },
+  { icon: Search, title: 'Relevant discovery', body: 'A focused way to explore opportunities by business context, location and stated requirements.' },
   { icon: ShieldCheck, title: 'Source transparency', body: 'Listings should point back to the original provider and show when information was last checked.' },
   { icon: BadgeCheck, title: 'Explainable matching', body: 'Clear rules should explain why an opportunity may be relevant. A match is not an approval or eligibility decision.' },
 ]
@@ -66,7 +66,7 @@ export default function OpportunitiesPage() {
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {principles.map(({ icon: Icon, title, body }) => <article key={title} className="rounded-2xl border border-amber-100 bg-white p-6"><Icon size={24} className="text-asili-green" /><h3 className="mt-4 text-lg font-bold">{title}</h3><p className="mt-2 text-sm leading-7 text-gray-600">{body}</p></article>)}
           </div>
-          <div className="mt-8 flex items-start gap-3 rounded-2xl border border-amber-200 bg-white/70 p-5"><CalendarClock className="mt-0.5 shrink-0 text-asili-green" size={21} /><p className="text-sm leading-6 text-gray-600">Before a listing is described as verified, its original source, provider, eligibility details, key dates and last-checked date must be reviewed. Users will always be directed to the original provider for authoritative information.</p></div>
+          <div className="mt-8 flex items-start gap-3 rounded-2xl border border-amber-200 bg-white/70 p-5"><BookOpen className="mt-0.5 shrink-0 text-asili-green" size={21} /><p className="text-sm leading-6 text-gray-600">Before a listing is described as verified, its original source, provider, eligibility details, key dates and last-checked date must be reviewed. Users will always be directed to the original provider for authoritative information.</p></div>
         </div>
       </section>
 
