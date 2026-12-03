@@ -46,6 +46,7 @@ export default function Header() {
             <div className="mt-3 grid grid-cols-2 gap-2 border-t border-[#eeeae1] pt-4">
               <Link href="/amka" onClick={() => setOpen(false)} className="rounded-xl border border-[#e9e5dc] px-3 py-3 text-sm font-semibold text-asili-green">AMKA Finance</Link>
               <Link href="/skillvault" onClick={() => setOpen(false)} className="rounded-xl border border-[#e9e5dc] px-3 py-3 text-sm font-semibold text-asili-green">SkillVault</Link>
+              <Link href="/opportunities" onClick={() => setOpen(false)} className="col-span-2 rounded-xl border border-[#e9e5dc] px-3 py-3 text-sm font-semibold text-asili-green">Asili Opportunities</Link>
             </div>
             <Link href="/collaborate" onClick={() => setOpen(false)} className="mt-2 rounded-full bg-asili-dark px-5 py-3 text-center text-sm font-bold text-white">Collaborate with us</Link>
           </div>
