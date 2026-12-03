@@ -422,9 +422,10 @@ export default function ResearchPage() {
               </h3>
               <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600">
                 An analysis of Musumba et al. (2022), based on 1,773 households
-                across eight sub-Saharan African countries. The note examines
-                livelihood transitions, associated factors and the limits of
-                measuring diversification by simply counting activities.
+                across eight sub-Saharan African countries, strengthened with
+                South African household and informal-business evidence. The note
+                examines livelihood transitions, measurement limits, financial
+                record-keeping and what Asili Tech aims to investigate.
               </p>
               <p className="mt-3 text-xs leading-6 text-slate-500">
                 Source: Agricultural Economics, 53(2), 246–256. Empirical study
