@@ -12,7 +12,7 @@ const done = [
   'Initial SkillVault personal-services pilot segment selected',
   'Initial SkillVault requirements and system-design foundations documented',
   'Public research agenda and literature-review notes established',
-  'Asili Tech Command Centre and public updates workflow established',
+  'A clear process for sharing public progress updates established',
 ]
 
 const inProgress = [
