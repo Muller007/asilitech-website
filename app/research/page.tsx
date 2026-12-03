@@ -438,6 +438,23 @@ export default function ResearchPage() {
               Read full research note
             </Link>
           </article>
+
+          <article className="mt-5 overflow-hidden rounded-3xl border border-emerald-200 bg-white shadow-sm">
+            <div className="grid md:grid-cols-[0.82fr_1.18fr]">
+              <div className="relative min-h-[250px] bg-slate-100">
+                <Image src="/research/shopkeeper-financial-literacy.svg" alt="Illustration of a small-business owner reviewing sales in a ledger" fill sizes="(max-width: 768px) 100vw, 40vw" className="object-cover" />
+              </div>
+              <div className="p-7 md:p-9">
+                <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  <span>Research note 003</span><span>·</span><span>Financial literacy and township business</span><span>·</span><span>December 2026</span>
+                </div>
+                <h3 className="mt-4 text-2xl font-semibold text-slate-950">Financial Literacy and Business Decisions in South African Spaza Shops</h3>
+                <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600">A critical reading of Mkhize, Mugova and Mashizha (2026), a study of 100 spaza shop owners in Gamalakhe Township. It examines how applied financial knowledge relates to budgeting, record-keeping, financing and investment decisions—and what this means for AMKA’s research direction.</p>
+                <p className="mt-3 text-xs leading-6 text-slate-500">Source: Southern African Journal of Entrepreneurship and Small Business Management, 18(1), a1241. Single-township purposive sample; findings are not nationally representative and do not establish causation.</p>
+                <Link href="/research/003-financial-literacy-and-spaza-shops" className="mt-5 inline-flex items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800">Read full research note</Link>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
