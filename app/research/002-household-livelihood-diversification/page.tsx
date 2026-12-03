@@ -3,7 +3,7 @@ import Link from "next/link";
 export const metadata = {
   title: "Research Note 002: Household Livelihood Diversification | Asili Tech",
   description:
-    "An empirical literature analysis of livelihood diversification among 1,773 rural households in eight sub-Saharan African countries.",
+    "A critical analysis of household livelihood diversification research, connected to South African informal-business evidence and Asili Tech’s research aims.",
 };
 
 const Metric = ({ value, label, detail }: { value: string; label: string; detail: string }) => (
@@ -184,7 +184,57 @@ export default function LivelihoodDiversityNote002() {
           </ul>
         </Section>
 
-        <Section title="9. What this raises for AMKA and SkillVault">
+
+        <Section title="9. What South African evidence adds">
+          <p>The Musumba et al. study helps explain why livelihood portfolios need to be examined over time and in context. To understand whether those ideas matter for Asili Tech’s launch market, they must be compared with evidence collected in South Africa. The local studies below do not replicate Musumba et al.’s design; they provide complementary evidence about household income patterns and informal businesses.</p>
+          <div className="rounded-2xl border border-emerald-100 bg-emerald-50/50 p-6">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800">South African household evidence · Mathebula et al. (2017)</p>
+            <h3 className="mt-2 text-xl font-semibold text-slate-950">Income diversification differs by settlement type.</h3>
+            <p className="mt-3 text-sm leading-7 text-slate-700">Using Statistics South Africa’s 2010/2011 Income and Expenditure Survey and Wave 3 of the National Income Dynamics Study, the authors examined households in the Eastern Cape, Limpopo and KwaZulu-Natal. They used the number of income sources, number of income earners and the Shannon Diversity Index. Their results indicate that traditional and urban formal households had greater income-source diversification than urban informal and rural formal households in the study provinces. They also describe different mixes of social transfers, remittances, business income, labour income and financial-capital returns across settlement types.</p>
+            <p className="mt-3 text-xs leading-6 text-slate-600">This is older household-level evidence from three provinces and specific datasets. It should not be treated as a current estimate of all South African workers or businesses.</p>
+            <p className="mt-3 text-sm"><a className="font-semibold text-emerald-700 underline" href="https://doi.org/10.17159/sajs.2017/20160073" target="_blank" rel="noreferrer">Read Mathebula et al. (2017), South African Journal of Science</a></p>
+          </div>
+          <div className="mt-5 rounded-2xl border border-slate-200 p-6">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800">Informal-enterprise evidence · Stats SA SESE 2023</p>
+            <h3 className="mt-2 text-xl font-semibold text-slate-950">Financial records remain uncommon among non-VAT-registered businesses.</h3>
+            <div className="mt-5 grid gap-3 sm:grid-cols-3">
+              <div className="rounded-xl bg-slate-50 p-4"><p className="text-3xl font-semibold text-emerald-700">71.8%</p><p className="mt-1 text-xs leading-5 text-slate-600">kept no financial accounts or records</p></div>
+              <div className="rounded-xl bg-slate-50 p-4"><p className="text-3xl font-semibold text-emerald-700">12.9%</p><p className="mt-1 text-xs leading-5 text-slate-600">kept simple informal records</p></div>
+              <div className="rounded-xl bg-slate-50 p-4"><p className="text-3xl font-semibold text-emerald-700">6.2%</p><p className="mt-1 text-xs leading-5 text-slate-600">kept full annual accounts</p></div>
+            </div>
+            <p className="mt-4 text-sm leading-7 text-slate-700">Statistics South Africa’s Survey of Employers and the Self-Employed reports that in 2023, 71.8% of people running non-VAT-registered businesses kept no accounts, 12.9% kept simple informal records and 6.2% kept full annual accounts. The survey estimated approximately 1.873 million people running at least one non-VAT-registered business. It also reported that 98.4% ran one such business.</p>
+            <p className="mt-3 text-sm leading-7 text-slate-700"><strong>Important interpretation:</strong> the survey’s business analysis focuses on the main business operated by each person. The finding that 98.4% ran one non-VAT-registered business does not establish that 98.4% had only one income source, job, skill or livelihood activity. A person may have one main business and also earn through wages, casual work, services, transfers or other activities.</p>
+            <p className="mt-3 text-xs leading-6 text-slate-600">The survey defines its business population using VAT-registration status and related informal-sector criteria. It is not a census of every form of self-employment or every income stream. Stats SA also cautions that changes in survey methods affect comparisons across survey years.</p>
+            <p className="mt-3 text-sm"><a className="font-semibold text-emerald-700 underline" href="https://www.statssa.gov.za/publications/P0276/P02762023.pdf" target="_blank" rel="noreferrer">Read Stats SA, Survey of Employers and the Self-Employed 2023 (P0276)</a></p>
+          </div>
+          <div className="mt-5 rounded-2xl border border-slate-200 p-6">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800">Peer-reviewed analysis · Jonck and Nwosu (2022)</p>
+            <h3 className="mt-2 text-xl font-semibold text-slate-950">Record-keeping practices are not uniform.</h3>
+            <p className="mt-3 text-sm leading-7 text-slate-700">Using the 2017 Survey of Employers and the Self-Employed, this study analysed 1,658 respondents and used binary logistic regression to examine how demographic variables relate to financial record-keeping among informal-sector small and medium-sized entities. The authors found statistically significant relationships between demographic variables and record-keeping practices, while the majority of entities in their sample did not practise financial record-keeping.</p>
+            <p className="mt-3 text-xs leading-6 text-slate-600">This supports investigating differences between user groups rather than assuming one product design will work equally well for everyone. It does not establish which interface or intervention will be effective.</p>
+            <p className="mt-3 text-sm"><a className="font-semibold text-emerald-700 underline" href="https://doi.org/10.4102/jef.v15i1.681" target="_blank" rel="noreferrer">Read Jonck and Nwosu (2022), Journal of Economic and Financial Sciences</a></p>
+          </div>
+          <p><strong>What this evidence collectively supports:</strong> income portfolios vary by context; a single activity count can conceal meaningful differences; and financial record-keeping is a real challenge for a large share of South African non-VAT-registered businesses. It does not prove that all informal workers have multiple income streams, that poor record-keeping is the only barrier to financial progress, or that a digital tool will automatically improve outcomes.</p>
+        </Section>
+
+        <Section title="10. What Asili Tech aims to achieve">
+          <p>Asili Tech’s broader aim is to help people make better-informed economic decisions and participate in work with greater clarity and trust. This research is one part of that ambition: understand how people actually earn, organise work, manage limited resources and demonstrate what they can do before designing technology around them.</p>
+          <div className="grid gap-4 md:grid-cols-2">
+            <div className="rounded-2xl border border-emerald-100 bg-emerald-50/50 p-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800">AMKA · Financial clarity</p>
+              <h3 className="mt-2 text-xl font-semibold text-slate-950">Help people understand the money moving through their activities.</h3>
+              <p className="mt-3 text-sm leading-7 text-slate-700">The research supports investigating simple ways to distinguish sales from profit, record costs, see cash-flow patterns and understand the contribution of different activities. The aim is useful financial understanding—not collecting data for its own sake, promising credit or pushing financial products.</p>
+            </div>
+            <div className="rounded-2xl border border-slate-200 p-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800">SkillVault · Trusted work identity</p>
+              <h3 className="mt-2 text-xl font-semibold text-slate-950">Help people make their capabilities and work evidence easier to recognise.</h3>
+              <p className="mt-3 text-sm leading-7 text-slate-700">The research supports investigating how people describe varied skills and work histories, show examples of completed work, build credible references and establish trust with new customers. The aim is to recognise demonstrated capability without making formal qualifications the only route to credibility.</p>
+            </div>
+          </div>
+          <p className="mt-4">These are product directions and hypotheses, not outcomes demonstrated by the cited studies. Asili Tech will test whether the problems are important to people, whether proposed approaches are usable and fair, and whether they improve decisions or access to work.</p>
+        </Section>
+
+        <Section title="11. What this raises for AMKA and SkillVault">
           <div className="rounded-2xl border border-emerald-100 bg-emerald-50/50 p-6">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800">AMKA · Hypothesis 02</p>
             <h3 className="mt-2 text-xl font-semibold text-slate-950">Understand the financial weight of each activity.</h3>
@@ -198,7 +248,7 @@ export default function LivelihoodDiversityNote002() {
           <p>Both are unvalidated hypotheses. User discovery, usability, fairness, data burden, privacy and outcome testing are required before product claims are made.</p>
         </Section>
 
-        <Section title="10. Questions for further research">
+        <Section title="12. Questions for further research">
           <ol className="list-decimal space-y-2 pl-6">
             <li>Does the number of income sources tell us enough about economic resilience?</li>
             <li>How should diversification be measured when activities have different units, costs and income patterns?</li>
@@ -210,7 +260,7 @@ export default function LivelihoodDiversityNote002() {
           </ol>
         </Section>
 
-        <Section title="11. Research takeaway">
+        <Section title="13. Research takeaway">
           <p className="text-lg font-medium text-slate-950">Counting activities tells us how many livelihood categories a household participates in; it does not tell us how financially important, profitable or risky those activities are.</p>
           <p>For Asili Tech, the next research step is to investigate the quality and structure of income portfolios, not just their size. AMKA may help users understand the financial composition of their activities, while SkillVault may need to represent the changing composition of their work. Both propositions remain hypotheses to test.</p>
         </Section>
@@ -218,6 +268,10 @@ export default function LivelihoodDiversityNote002() {
         <footer className="mt-14 border-t border-slate-200 pt-8 text-sm leading-7 text-slate-600">
           <strong className="text-slate-900">Reference</strong>
           <p>Musumba, M., Palm, C. A., Komarek, A. M., Mutuo, P. K., & Kaya, B. (2022). Household livelihood diversification in rural Africa. <em>Agricultural Economics, 53</em>(2), 246–256. https://doi.org/10.1111/agec.12694</p>
+          <p>Mathebula, J., Molokomme, M., Jonas, S., & Nhemachena, C. (2017). Estimation of household income diversification in South Africa: A case study of three provinces. <em>South African Journal of Science, 113</em>(1/2). https://doi.org/10.17159/sajs.2017/20160073</p>
+          <p>Statistics South Africa. (2025). <em>Survey of Employers and the Self-Employed, 2023</em> (Statistical Release P0276). https://www.statssa.gov.za/publications/P0276/P02762023.pdf</p>
+          <p>Jonck, P., & Nwosu, L. (2022). The influence of demographic variables on financial record-keeping in small- and medium-sized enterprises in the South African informal sector. <em>Journal of Economic and Financial Sciences, 15</em>(1). https://doi.org/10.4102/jef.v15i1.681</p>
+
           <p><a className="text-emerald-700 underline" href="https://onlinelibrary.wiley.com/doi/full/10.1111/agec.12694" target="_blank" rel="noreferrer">Publisher full text</a> · <a className="text-emerald-700 underline" href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/agec.12694" target="_blank" rel="noreferrer">Publisher PDF</a> · <a className="text-emerald-700 underline" href="https://cgspace.cgiar.org/items/7fb2cb8a-aad0-4b82-b82d-b8a56bd854a7" target="_blank" rel="noreferrer">CGIAR repository</a></p>
           <p className="mt-4">Research note status: analysis of published literature. This is not original empirical research by Asili Tech or a claim of validated product impact.</p>
         </footer>
