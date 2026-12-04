@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Small business owner reviewing shop finances</title><desc id="desc">A bright illustration of a shop owner recording sales in a ledger beside a calculator, with shelves of goods behind her.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b3b5b"/><stop offset="1" stop-color="#167b66"/></linearGradient><linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd36b"/><stop offset="1" stop-color="#ff914d"/></linearGradient></defs>
+<rect width="1200" height="650" rx="36" fill="url(#bg)"/><circle cx="1000" cy="90" r="180" fill="#ffffff" opacity=".07"/><circle cx="120" cy="560" r="210" fill="#ffffff" opacity=".06"/>
+<rect x="62" y="70" width="1076" height="510" rx="28" fill="#f8f4e9"/>
+<rect x="90" y="100" width="1020" height="180" rx="18" fill="#e6f0e8"/>
+<rect x="115" y="125" width="970" height="18" rx="9" fill="#174c40"/>
+<g>
+<rect x="130" y="155" width="120" height="92" rx="12" fill="#f4b544"/><rect x="270" y="155" width="120" height="92" rx="12" fill="#e66d4f"/><rect x="410" y="155" width="120" height="92" rx="12" fill="#4f9e86"/><rect x="550" y="155" width="120" height="92" rx="12" fill="#5486bd"/><rect x="690" y="155" width="120" height="92" rx="12" fill="#f4b544"/><rect x="830" y="155" width="120" height="92" rx="12" fill="#e66d4f"/><rect x="970" y="155" width="90" height="92" rx="12" fill="#4f9e86"/>
+<g fill="#fff" opacity=".8"><rect x="150" y="175" width="80" height="16" rx="8"/><rect x="290" y="175" width="80" height="16" rx="8"/><rect x="430" y="175" width="80" height="16" rx="8"/><rect x="570" y="175" width="80" height="16" rx="8"/><rect x="710" y="175" width="80" height="16" rx="8"/><rect x="850" y="175" width="80" height="16" rx="8"/></g>
+</g>
+<rect x="90" y="300" width="1020" height="245" rx="20" fill="#c78b56"/>
+<rect x="112" y="320" width="976" height="205" rx="14" fill="#f5dfbf"/>
+<ellipse cx="600" cy="320" rx="230" ry="34" fill="#9d633d"/>
+<path d="M430 315c10-115 75-175 170-175s160 60 170 175" fill="#173e70"/>
+<path d="M455 200c25-105 230-130 290 0l-22 28H475z" fill="#f1a64b"/>
+<ellipse cx="600" cy="230" rx="104" ry="120" fill="#8a4f34"/>
+<path d="M500 205c-15-95 175-145 205-15-50-30-145-40-205 15" fill="#172c4c"/>
+<path d="M520 245q30 18 55 0M625 245q30 18 55 0" stroke="#2a1b18" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M580 300q22 18 45 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M470 330q130-60 260 0v175H470z" fill="#14836c"/>
+<path d="M490 365q-65 35-80 115M710 365q65 35 80 115" stroke="#8a4f34" stroke-width="34" stroke-linecap="round" fill="none"/>
+<rect x="220" y="430" width="360" height="76" rx="10" fill="#fff" transform="rotate(-4 220 430)"/><path d="M260 455h230M255 475h205M250 495h180" stroke="#7f9c9a" stroke-width="5" stroke-linecap="round"/>
+<rect x="760" y="415" width="150" height="95" rx="14" fill="#173e70"/><rect x="778" y="432" width="114" height="24" rx="6" fill="#b9e6d2"/><g fill="#fff"><circle cx="795" cy="476" r="7"/><circle cx="825" cy="476" r="7"/><circle cx="855" cy="476" r="7"/><circle cx="885" cy="476" r="7"/></g>
+<rect x="940" y="350" width="92" height="74" rx="14" fill="url(#sun)"/><path d="M962 387h48M986 365v44" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<text x="600" y="620" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#fff">FINANCIAL CLARITY STARTS WITH UNDERSTANDING THE NUMBERS</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Skilled worker and trusted professional identity</title><desc id="desc">A vibrant illustration of a skilled tradesperson holding tools, with a verified work record and shield symbol.</desc>
+<defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25245f"/><stop offset="1" stop-color="#0b6c72"/></linearGradient><linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb44d"/><stop offset="1" stop-color="#ee6c45"/></linearGradient></defs>
+<rect width="1200" height="650" rx="36" fill="url(#bg2)"/><circle cx="1000" cy="100" r="200" fill="#fff" opacity=".06"/>
+<rect x="70" y="70" width="1060" height="510" rx="28" fill="#f5f7f4"/>
+<rect x="105" y="105" width="990" height="440" rx="22" fill="#e6edf3"/>
+<path d="M130 140h940" stroke="#d0dbe4" stroke-width="8" stroke-linecap="round"/>
+<rect x="780" y="185" width="250" height="300" rx="20" fill="#fff" stroke="#d2dce6" stroke-width="5"/>
+<rect x="820" y="225" width="170" height="22" rx="11" fill="#cbd7e3"/><rect x="820" y="275" width="130" height="14" rx="7" fill="#dce5ed"/><rect x="820" y="310" width="155" height="14" rx="7" fill="#dce5ed"/>
+<circle cx="905" cy="405" r="58" fill="#dff4e8"/><path d="m875 405 22 22 42-48" stroke="#17845e" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330 300c0-115 55-175 145-175s145 60 145 175v210H330z" fill="#1b4772"/>
+<path d="M345 188q130-150 260 0l-15 28H360z" fill="url(#orange)"/><ellipse cx="475" cy="245" rx="92" ry="110" fill="#8a5037"/>
+<path d="M385 220q-10-120 100-120 95 10 90 120-60-55-190 0" fill="#172d4b"/>
+<path d="M420 252q25 18 48 0M495 252q25 18 48 0" stroke="#2c1b17" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M450 295q28 18 54 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M370 360q105-60 210 0l45 150H325z" fill="#1e8b76"/><path d="M365 385 285 480M580 385l75 95" stroke="#8a5037" stroke-width="30" stroke-linecap="round"/>
+<rect x="225" y="450" width="120" height="28" rx="12" fill="#e66f42" transform="rotate(-24 225 450)"/><rect x="630" y="450" width="120" height="28" rx="12" fill="#e6a63f" transform="rotate(24 630 450)"/>
+<path d="M940 145l78 28v66c0 55-35 94-78 116-43-22-78-61-78-116v-66z" fill="#167a65"/><path d="m906 236 25 25 48-57" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="620" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#fff">MAKE SKILLS VISIBLE. BUILD TRUST THROUGH EVIDENCE.</text>
+</svg>
