@@ -4,8 +4,8 @@ import { ArrowRight, Briefcase, ShieldCheck, Wallet, Users } from 'lucide-react'
 import { site } from '@/lib/site'
 
 export const metadata = {
-  title: 'Products | Asili Tech',
-  description: 'Explore AMKA Finance and SkillVault, two product initiatives designed around financial understanding and professional opportunity.',
+  title: 'Ventures | Asili Tech',
+  description: 'Explore Asili Tech's ventures: practical initiatives developed in response to research and community needs.',
 }
 
 export default function Products() {
@@ -14,9 +14,9 @@ export default function Products() {
       <section className="relative overflow-hidden bg-asili-dark text-white">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_10%,rgba(212,160,63,0.2),transparent_35%)]" />
         <div className="section-container relative max-w-7xl py-16 md:py-24">
-          <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-asili-gold">Our products</p>
+          <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-asili-gold">Our ventures</p>
           <h1 className="max-w-4xl text-4xl font-semibold leading-tight tracking-tight text-white md:text-6xl">Tools for the way people really work and earn.</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75">Three connected product initiatives. One shared ambition: make financial lives easier to understand, professional capabilities easier to recognise and economic opportunities easier to discover.</p>
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75">Our ventures turn research and community learning into practical responses to barriers around financial visibility, skills recognition and access to opportunity.</p>
         </div>
       </section>
 
