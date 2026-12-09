@@ -5,7 +5,7 @@ import { site } from '@/lib/site'
 
 export const metadata = {
   title: 'Ventures | Asili Tech',
-  description: 'Explore Asili Tech's ventures: practical initiatives developed in response to research and community needs.',
+  description: "Explore Asili Tech’s ventures: practical initiatives developed in response to research and community needs.",
 }
 
 export default function Products() {
