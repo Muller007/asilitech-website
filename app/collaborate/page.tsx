@@ -1,31 +1,46 @@
 import { site } from '@/lib/site'
 
-export const metadata = { title: 'Collaborate | Asili Tech' }
+export const metadata = {
+  title: 'Get Involved | Asili Tech',
+  description: 'Join Asili Tech in researching economic visibility and building practical responses with communities and partners.',
+}
 
 const groups = [
   {
-    title: 'Personal-service professionals',
-    body: 'Are you a hairdresser, barber, nail technician, makeup artist or beauty professional in Johannesburg? We would value a conversation about how you find customers, show your work and build trust.',
-    cta: 'Express interest in SkillVault',
-    subject: 'SkillVault%20professional%20pilot',
+    title: 'Workers and independent professionals',
+    body: 'Tell us about the work you do, how you demonstrate your skills, find customers and build trust. Your experience can help us ask better questions and design more useful responses.',
+    cta: 'Share your experience',
+    subject: 'Community%20experience',
   },
   {
-    title: 'Potential customers',
-    body: 'If you regularly book personal services, tell us how you discover providers, what makes you trust them and what would make booking easier.',
-    cta: 'Share customer feedback',
-    subject: 'SkillVault%20customer%20research',
+    title: 'Small and micro-business owners',
+    body: 'We want to understand how small businesses keep records, make financial decisions, find customers and access funding, procurement and support. We welcome conversations with owners at different stages.',
+    cta: 'Talk to us about your business',
+    subject: 'Small%20business%20research',
   },
   {
-    title: 'Researchers and advisors',
-    body: 'We welcome researchers and academic partners interested in informal livelihoods, financial inclusion, quantitative modelling, marketplace trust and responsible technology. We are open to discussing research questions, methods and knowledge exchange.',
-    cta: 'Share your expertise',
-    subject: 'Research%20and%20advisory',
+    title: 'Researchers and educators',
+    body: 'We welcome conversations about informal livelihoods, skills recognition, financial inclusion, labour markets, economic measurement, responsible data and research methods.',
+    cta: 'Explore research collaboration',
+    subject: 'Research%20collaboration',
   },
   {
-    title: 'Technical and ecosystem partners',
-    body: 'We welcome conversations with organisations that can contribute pilot access, technical expertise, mentorship, research support or suitable non-dilutive funding. We are currently exploring partnerships and early-stage support; this is not an announcement of an open investment round.',
-    cta: 'Discuss collaboration',
-    subject: 'Partnership%20enquiry',
+    title: 'Community organisations and networks',
+    body: 'We are interested in working with groups that already have trusted relationships with workers, entrepreneurs and local communities. We want to learn together, not duplicate existing work.',
+    cta: 'Discuss community partnership',
+    subject: 'Community%20partnership',
+  },
+  {
+    title: 'Institutions and ecosystem partners',
+    body: 'Universities, employers, public institutions, funders and business networks can help test evidence, strengthen pathways and support responsible pilots. We welcome practical conversations about shared priorities.',
+    cta: 'Discuss a partnership',
+    subject: 'Institutional%20partnership',
+  },
+  {
+    title: 'Builders and venture collaborators',
+    body: 'We welcome people with product, design, technology, business development and operational expertise who want to help turn validated problems into sustainable solutions.',
+    cta: 'Build with Asili',
+    subject: 'Venture%20collaboration',
   },
 ]
 
@@ -34,47 +49,24 @@ export default function Collaborate() {
     <div>
       <section className="bg-asili-dark py-16 text-white md:py-20">
         <div className="section-container max-w-3xl">
-          <h1 className="mb-4 text-white">Build with us</h1>
-          <p className="text-lg text-gray-100">
-            Asili Tech is building deliberately. The most useful support at this
-            stage is honest feedback, access to real problems, pilot participants
-            and people who can challenge our assumptions.
-          </p>
+          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-asili-gold">Participation starts with a conversation</p>
+          <h1 className="mb-4 text-white">Help shape what comes next.</h1>
+          <p className="text-lg leading-8 text-gray-100">Asili Tech is developing its research, community and venture work. We are looking for honest experience, critical questions and partners who can help us understand the challenge and test practical responses.</p>
         </div>
       </section>
       <section className="section-container py-16">
         <div className="grid gap-6 md:grid-cols-2">
-          {groups.map((g) => (
-            <div key={g.title} className="card">
-              <h2 className="mb-3 text-2xl">{g.title}</h2>
-              <p className="mb-6 text-gray-700">{g.body}</p>
-              <a href={`mailto:${site.email}?subject=${g.subject}`} className="font-semibold text-asili-green hover:text-asili-gold">
-                {g.cta} →
-              </a>
-            </div>
-          ))}
+          {groups.map((g) => <div key={g.title} className="card"><h2 className="mb-3 text-2xl">{g.title}</h2><p className="mb-6 text-gray-700">{g.body}</p><a href={`mailto:${site.email}?subject=${g.subject}`} className="font-semibold text-asili-green hover:text-asili-gold">{g.cta} →</a></div>)}
         </div>
       </section>
       <section className="bg-asili-cream py-16">
         <div className="section-container max-w-3xl">
-          <h2 className="mb-8">Common questions</h2>
+          <h2 className="mb-8">How participation works</h2>
           <div className="space-y-6">
-            <div>
-              <h3 className="mb-2 text-lg">Is SkillVault open to the public?</h3>
-              <p className="text-gray-700">Not yet. We are defining the MVP and validating the first personal-services pilot. Expressing interest does not guarantee access to a live product.</p>
-            </div>
-            <div>
-              <h3 className="mb-2 text-lg">Can I participate in research?</h3>
-              <p className="text-gray-700">You can share product feedback. Any formal research use of personal information or participant data will require an appropriate consent process and safeguards.</p>
-            </div>
-            <div>
-              <h3 className="mb-2 text-lg">Are you seeking funding?</h3>
-              <p className="text-gray-700">We are exploring suitable non-dilutive funding, technical credits and ecosystem partnerships. We are not presenting an open investment round.</p>
-            </div>
-            <div>
-              <h3 className="mb-2 text-lg">Where are you based?</h3>
-              <p className="text-gray-700">Asili Tech is currently founder-led from Johannesburg, South Africa, with a longer-term focus on problems and opportunities across African markets.</p>
-            </div>
+            <div><h3 className="mb-2 text-lg">Do I need to use an Asili product?</h3><p className="text-gray-700">No. You can contribute to conversations, research planning or community activities without using AMKA, SkillVault or another product.</p></div>
+            <div><h3 className="mb-2 text-lg">Will my information be used in research?</h3><p className="text-gray-700">Not automatically. Any formal research use of personal information or participant data requires an appropriate consent process, clear purpose and safeguards.</p></div>
+            <div><h3 className="mb-2 text-lg">Is the movement already established?</h3><p className="text-gray-700">We are developing the idea and inviting people to help shape it. We will not claim a large membership, representative mandate or demonstrated impact before those things exist.</p></div>
+            <div><h3 className="mb-2 text-lg">Where is Asili based?</h3><p className="text-gray-700">Asili Tech is currently founder-led from Johannesburg, South Africa, with an Africa-first outlook and a commitment to learn through local evidence and partnerships.</p></div>
           </div>
         </div>
       </section>
