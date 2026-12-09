@@ -6,14 +6,14 @@ import Footer from '@/components/Footer'
 export const metadata: Metadata = {
   metadataBase: new URL('https://asilitech.com'),
   title: {
-    default: 'Asili Tech | Digital infrastructure for economic participation',
+    default: 'Asili Tech | Make Every Contribution Count',
     template: '%s | Asili Tech',
   },
-  description: 'Asili Tech is an Africa-first technology and research venture exploring trusted digital infrastructure for financial visibility, professional identity and economic participation.',
+  description: 'Asili Tech is an African research, innovation and economic development organisation advancing economic visibility, recognition and participation.',
   applicationName: 'Asili Tech',
   openGraph: {
-    title: 'Asili Tech | Digital infrastructure for economic participation',
-    description: 'Research-led technology for financial visibility, professional identity and trusted economic participation.',
+    title: 'Asili Tech | Make Every Contribution Count',
+    description: 'Researching barriers to economic visibility, working alongside communities and developing practical ventures for a more inclusive economy.',
     url: 'https://asilitech.com',
     siteName: 'Asili Tech',
     type: 'website',
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Asili Tech | Digital infrastructure for economic participation',
-    description: 'Research-led technology for financial visibility, professional identity and trusted economic participation.',
+    title: 'Asili Tech | Make Every Contribution Count',
+    description: 'Research, recognition and practical action for more inclusive economies.',
   },
 }
 
