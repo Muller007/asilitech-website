@@ -2,16 +2,17 @@ import { site } from '@/lib/site'
 
 export const metadata = {
   title: 'Progress | Asili Tech',
-  description: 'A transparent view of Asili Tech product definition, research and validation work.',
+  description: 'A transparent view of Asili Tech research, movement development, product definition and validation work.',
 }
 
 const done = [
-  'Asili Tech public website and product information established',
+  'Asili Tech public website and initial research and product foundations established',
   'AMKA financial intelligence concept and initial implementation work explored',
   'SkillVault marketplace and independent Professional Passport direction defined',
   'Initial SkillVault personal-services pilot segment selected',
   'Initial SkillVault requirements and system-design foundations documented',
   'Public research agenda and literature-review notes established',
+  'Strategic direction expanded to include economic visibility, community participation and practical ventures',
   'A clear process for sharing public progress updates established',
 ]
 
@@ -19,7 +20,8 @@ const inProgress = [
   'AMKA product refinement and validation planning',
   'SkillVault MVP requirements, user journeys and domain architecture',
   'SkillVault pilot discovery with personal-service professionals and customers',
-  'Research strategy and evidence register development',
+  'Economic visibility research programme and evidence register development',
+  'Developing the Make Every Contribution Count movement with community input',
   'Funding, research and technical-support programme exploration',
   'Refining the research direction on portfolio optimisation for multi-income informal workers',
 ]
@@ -31,6 +33,8 @@ const next = [
   'Test the proposed request, application and service-completion workflow',
   'Develop a feasible research design and identify appropriate ethics requirements',
   'Explore research, pilot and ecosystem partnerships',
+  'Develop a South African baseline study on economic visibility, subject to feasible methods and appropriate ethics requirements',
+  'Invite community and institutional partners to shape practical pilots',
   'Publish progress and outcomes only when they can be substantiated',
 ]
 
