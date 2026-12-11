@@ -1,17 +1,18 @@
-# Research Note 005: What Makes a Worker Trustworthy? A Johannesburg Exploratory Study Protocol
+# Research Note 005: What Makes a Worker Trustworthy? A Johannesburg Handyman and Minor Home-Repair Study Protocol
 
 **Research series:** Asili Tech Research  
 **Theme:** Professional recognition, trust and access to work  
 **Document type:** Exploratory qualitative study protocol  
 **Protocol date:** 11 December 2026  
 **Proposed setting:** Johannesburg, South Africa  
+**Initial service category:** Independent handyman and minor home-repair services  
 **Status:** Protocol in development. No participants have been recruited and no interviews or original empirical data have been collected.
 
 ## Abstract
 
 Research Note 004 reviewed evidence on skills recognition, informal work and trust in South African service markets. It identified a practical question that cannot be answered by literature alone: what information do customers actually use when deciding whether to hire an independent service provider, and how do workers demonstrate capability and reliability when they lack conventional credentials?
 
-This protocol proposes a small exploratory qualitative study focused on one service category: home maintenance and repair. It would compare the perspectives of independent providers and people or organisations that have recently hired such providers. Semi-structured interviews and simple hypothetical provider profiles would be used to explore hiring decisions, evidence preferences, perceived risks and fairness concerns.
+This protocol proposes a small exploratory qualitative study focused on one service category: independent handyman and minor home-repair services. It would compare the perspectives of independent providers and people or organisations that have recently hired such providers. Semi-structured interviews and simple hypothetical provider profiles would be used to explore hiring decisions, evidence preferences, perceived risks and fairness concerns.
 
 The proposed sample is 8–12 providers and 8–12 customers or hiring decision-makers. This is an indicative purposive sample for theme discovery, not a statistically representative sample of Johannesburg or South Africa. The study is not approved to commence. Recruitment and data collection must wait until feasibility, the appropriate research-ethics review route, informed consent, POPIA safeguards and any necessary gatekeeper permissions have been established.
 
@@ -33,7 +34,7 @@ The proposed study tests whether this distinction reflects how people actually m
 
 **Primary research question**
 
-When hiring an independent home-maintenance or repair provider in Johannesburg, what evidence do customers consider credible, and how do providers demonstrate their capability, reliability and accountability?
+When hiring an independent handyman or minor home-repair provider in Johannesburg, what evidence do customers consider credible, and how do providers demonstrate their capability, reliability and accountability?
 
 **Supporting questions**
 
@@ -54,7 +55,7 @@ When hiring an independent home-maintenance or repair provider in Johannesburg, 
 
 ## 3. Scope and boundaries
 
-The first study would be limited to independent home-maintenance and repair services in Johannesburg. The final task categories should be narrowed further during feasibility work—for example, general repairs, painting or plumbing-related maintenance—without implying that the study can assess technical competence.
+The first study is limited to independent handyman and minor home-repair services in Johannesburg. The focus is on small household fixes and routine, non-specialist maintenance rather than major renovations or work requiring regulated or specialist contractors. The exact task examples and recruitment feasibility should be confirmed during the pre-study stage. The research will explore how people assess evidence; it will not test or certify anyone’s technical competence.
 
 The study would not:
 - test or rank individual workers;
@@ -76,8 +77,8 @@ Exploratory qualitative research using semi-structured interviews. Participants 
 
 | Group | Indicative number | Inclusion focus |
 |---|---:|---|
-| Independent service providers | 8–12 | Adults who have independently offered home-maintenance or repair services in Johannesburg within the previous 12 months |
-| Customers / hiring decision-makers | 8–12 | Adults who have hired or seriously considered hiring an independent home-maintenance or repair provider in Johannesburg within the previous 12 months |
+| Independent service providers | 8–12 | Adults who have independently offered handyman and minor home-repair services in Johannesburg within the previous 12 months |
+| Customers / hiring decision-makers | 8–12 | Adults who have hired or seriously considered hiring an independent handyman or minor home-repair provider in Johannesburg within the previous 12 months |
 
 These are planning ranges, not statistical power targets. Purposive recruitment would seek variation in experience and hiring context. Recruitment feasibility and the adequacy of the sample would be assessed during the approved study, not assumed in advance.
 
@@ -97,7 +98,7 @@ The questions below are draft instruments for protocol development. They must be
 
 ### A. Questions for customers or hiring decision-makers
 
-1. Think about the most recent time you hired, or seriously considered hiring, someone for a home repair or maintenance task. How did you find that person?
+1. Think about the most recent time you hired, or seriously considered hiring, a handyman or minor home-repair worker. How did you find that person?
 2. What did you want to know before deciding to contact or hire them?
 3. What made you feel confident—or uncertain—about the person?
 4. Which mattered most in that situation: a referral, previous work, photographs, qualifications, reviews, references, business details, identity checks or something else? Why?
@@ -110,7 +111,7 @@ The questions below are draft instruments for protocol development. They must be
 
 ### B. Questions for independent service providers
 
-1. What kinds of home-maintenance or repair work do you currently offer?
+1. What kinds of handyman or minor home-repair work do you currently offer?
 2. How do customers usually find you?
 3. What do customers commonly ask before agreeing to a job?
 4. How do you show that you can do a particular task?
