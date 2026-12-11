@@ -82,7 +82,7 @@ export default function ResearchPage() {
             ASILI TECH RESEARCH · ECONOMIC PARTICIPATION
           </p>
           <h1 className="max-w-2xl text-4xl font-semibold leading-tight tracking-tight text-slate-950 md:text-6xl">
-            Understanding how people make a living across multiple income streams.
+            Understanding how people create, demonstrate and grow economic value.
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600">
             Asili Tech investigates how people earn, manage money, demonstrate their
@@ -453,6 +453,18 @@ export default function ResearchPage() {
                 <p className="mt-3 text-xs leading-6 text-slate-500">Source: Southern African Journal of Entrepreneurship and Small Business Management, 18(1), a1241. Single-township purposive sample; findings are not nationally representative and do not establish causation.</p>
                 <Link href="/research/003-financial-literacy-and-spaza-shops" className="mt-5 inline-flex items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800">Read full research note</Link>
               </div>
+            </div>
+          </article>
+
+          <article className="mt-5 overflow-hidden rounded-3xl border border-emerald-200 bg-white shadow-sm">
+            <div className="p-7 md:p-9">
+              <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <span>Research note 004</span><span>·</span><span>Professional recognition and trust</span><span>·</span><span>December 2026</span>
+              </div>
+              <h3 className="mt-4 text-2xl font-semibold text-slate-950">Beyond Credentials: Evidence and Trust in South Africa’s Informal Service Economy</h3>
+              <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600">A critical review of South African and regional evidence on how workers demonstrate practical capability, how hiring parties assess trust, and what a fair, user-controlled professional record should—and should not—claim to prove.</p>
+              <p className="mt-3 text-xs leading-6 text-slate-500">Evidence review and proposed research design. No original participant data has been collected. The proposed Johannesburg study remains subject to feasibility and ethical review.</p>
+              <Link href="/research/004-beyond-credentials" className="mt-5 inline-flex items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800">Read full research note</Link>
             </div>
           </article>
         </div>
