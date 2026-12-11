@@ -226,11 +226,7 @@ export default function ResearchPage() {
             From livelihood data to a constrained allocation model.
           </h2>
           <p className="mt-5 text-base leading-7 text-slate-600">
-            These stages are an indicative long-term Asili Tech research framework,
-            not an official university or capstone schedule. Their sequence,
-            timing and methods may change as the research question is refined,
-            feasibility is assessed and any relevant institutional requirements
-            are established.
+            These stages describe this proposed financial engineering study only. They are not the timetable for all Asili Tech research and are not an official university or capstone schedule. Their sequence, timing and methods may change as the question is refined, feasibility is assessed and any relevant institutional requirements are established.
           </p>
         </div>
 
