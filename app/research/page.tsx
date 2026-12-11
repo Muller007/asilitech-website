@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata = {
   title: "Research | Asili Tech",
   description:
-    "The research direction exploring income allocation, financial decision-making and the realities of multi-income informal work.",
+    "Asili Tech research into economic livelihoods, financial visibility, professional recognition and access to opportunity.",
 };
 
 const phases = [
@@ -82,7 +82,7 @@ export default function ResearchPage() {
             ASILI TECH RESEARCH · ECONOMIC PARTICIPATION
           </p>
           <h1 className="max-w-2xl text-4xl font-semibold leading-tight tracking-tight text-slate-950 md:text-6xl">
-            Understanding how people make a living across multiple income streams.
+            Understanding how people create, demonstrate and grow economic value.
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600">
             Asili Tech investigates how people earn, manage money, demonstrate their
@@ -130,7 +130,7 @@ export default function ResearchPage() {
           <div className="grid gap-10 md:grid-cols-[0.72fr_1.28fr]">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">
-                The research question
+                One financial engineering research direction
               </p>
               <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 md:text-4xl">
                 Portfolio optimisation for multi-income informal workers in South Africa
@@ -144,7 +144,7 @@ export default function ResearchPage() {
                 levels of uncertainty.
               </p>
               <p>
-                The proposed research asks how constrained quantitative and optimisation
+                This is one proposed quantitative research direction within Asili Tech’s wider research agenda, not the whole programme. It asks how constrained quantitative and optimisation
                 methods could help describe these trade-offs and support more
                 informed allocation decisions. It will consider limited working
                 time, operating capital, costs, irregular demand and uncertainty,
@@ -220,17 +220,13 @@ export default function ResearchPage() {
       <section className="mx-auto max-w-7xl px-6 py-16 md:px-10 md:py-24">
         <div className="max-w-2xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">
-            Research pathway
+            Indicative pathway for this proposed study
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 md:text-4xl">
-            From understanding the problem to evaluating a model.
+            From livelihood data to a constrained allocation model.
           </h2>
           <p className="mt-5 text-base leading-7 text-slate-600">
-            These stages are an indicative long-term Asili Tech research framework,
-            not an official university or capstone schedule. Their sequence,
-            timing and methods may change as the research question is refined,
-            feasibility is assessed and any relevant institutional requirements
-            are established.
+            These stages describe this proposed financial engineering study only. They are not the timetable for all Asili Tech research and are not an official university or capstone schedule. Their sequence, timing and methods may change as the question is refined, feasibility is assessed and any relevant institutional requirements are established.
           </p>
         </div>
 
@@ -453,6 +449,18 @@ export default function ResearchPage() {
                 <p className="mt-3 text-xs leading-6 text-slate-500">Source: Southern African Journal of Entrepreneurship and Small Business Management, 18(1), a1241. Single-township purposive sample; findings are not nationally representative and do not establish causation.</p>
                 <Link href="/research/003-financial-literacy-and-spaza-shops" className="mt-5 inline-flex items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800">Read full research note</Link>
               </div>
+            </div>
+          </article>
+
+          <article className="mt-5 overflow-hidden rounded-3xl border border-emerald-200 bg-white shadow-sm">
+            <div className="p-7 md:p-9">
+              <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <span>Research note 004</span><span>·</span><span>Professional recognition and trust</span><span>·</span><span>December 2026</span>
+              </div>
+              <h3 className="mt-4 text-2xl font-semibold text-slate-950">Beyond Credentials: Evidence and Trust in South Africa’s Informal Service Economy</h3>
+              <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600">A critical review of South African and regional evidence on how workers demonstrate practical capability, how hiring parties assess trust, and what a fair, user-controlled professional record should—and should not—claim to prove.</p>
+              <p className="mt-3 text-xs leading-6 text-slate-500">Evidence review and proposed research design. No original participant data has been collected. The proposed Johannesburg study remains subject to feasibility and ethical review.</p>
+              <Link href="/research/004-beyond-credentials" className="mt-5 inline-flex items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800">Read full research note</Link>
             </div>
           </article>
         </div>
