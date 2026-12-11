@@ -463,6 +463,18 @@ export default function ResearchPage() {
               <Link href="/research/004-beyond-credentials" className="mt-5 inline-flex items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800">Read full research note</Link>
             </div>
           </article>
+
+          <article className="mt-5 overflow-hidden rounded-3xl border border-emerald-200 bg-white shadow-sm">
+            <div className="p-7 md:p-9">
+              <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <span>Research note 005</span><span>·</span><span>Professional recognition and trust</span><span>·</span><span>December 2026</span>
+              </div>
+              <h3 className="mt-4 text-2xl font-semibold text-slate-950">What Makes a Worker Trustworthy? A Johannesburg Exploratory Study Protocol</h3>
+              <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600">A proposed qualitative study exploring what evidence customers consider credible when hiring independent home-maintenance and repair providers, and how workers demonstrate capability, reliability and accountability.</p>
+              <p className="mt-3 text-xs leading-6 text-slate-500">Protocol only. No participants have been recruited and no interviews or original empirical data have been collected. Recruitment is subject to appropriate ethics review and data-protection safeguards.</p>
+              <Link href="/research/005-worker-trust-study" className="mt-5 inline-flex items-center justify-center rounded-lg bg-emerald-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800">Read study protocol</Link>
+            </div>
+          </article>
         </div>
       </section>
 
