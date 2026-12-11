@@ -4,7 +4,7 @@ import Image from "next/image";
 export const metadata = {
   title: "Research | Asili Tech",
   description:
-    "The research direction exploring income allocation, financial decision-making and the realities of multi-income informal work.",
+    "Asili Tech research into economic livelihoods, financial visibility, professional recognition and access to opportunity.",
 };
 
 const phases = [
@@ -130,7 +130,7 @@ export default function ResearchPage() {
           <div className="grid gap-10 md:grid-cols-[0.72fr_1.28fr]">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">
-                The research question
+                One financial engineering research direction
               </p>
               <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 md:text-4xl">
                 Portfolio optimisation for multi-income informal workers in South Africa
@@ -144,7 +144,7 @@ export default function ResearchPage() {
                 levels of uncertainty.
               </p>
               <p>
-                The proposed research asks how constrained quantitative and optimisation
+                This is one proposed quantitative research direction within Asili Tech’s wider research agenda, not the whole programme. It asks how constrained quantitative and optimisation
                 methods could help describe these trade-offs and support more
                 informed allocation decisions. It will consider limited working
                 time, operating capital, costs, irregular demand and uncertainty,
@@ -220,10 +220,10 @@ export default function ResearchPage() {
       <section className="mx-auto max-w-7xl px-6 py-16 md:px-10 md:py-24">
         <div className="max-w-2xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">
-            Research pathway
+            Indicative pathway for this proposed study
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 md:text-4xl">
-            From understanding the problem to evaluating a model.
+            From livelihood data to a constrained allocation model.
           </h2>
           <p className="mt-5 text-base leading-7 text-slate-600">
             These stages are an indicative long-term Asili Tech research framework,
