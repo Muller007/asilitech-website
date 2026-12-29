@@ -1,5 +1,6 @@
-export const metadata = { title: 'About | Asili Tech' }
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/about", "About", "Asili Tech is a founder-led technology venture in Johannesburg, South Africa, developing tools for financial understanding, professional recognition and opportunity.", "/logo.png", "website")
 export default function About() {
   return (
     <div>
@@ -52,7 +53,7 @@ export default function About() {
           </p>
           <p>
             They are distinct products, not one combined application. Their shared
-            purpose is to make more of people's economic lives visible, understood
+            purpose is to make more of people’s economic lives visible, understood
             and recognised.
           </p>
         </div>

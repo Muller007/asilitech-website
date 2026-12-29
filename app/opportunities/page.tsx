@@ -2,11 +2,9 @@ import Link from 'next/link'
 import { ArrowRight, ArrowUpRight, BadgeCheck, Briefcase, BookOpen, Search, ShieldCheck, Users } from 'lucide-react'
 import { site } from '@/lib/site'
 
-export const metadata = {
-  title: 'Asili Opportunities | Discover business opportunities',
-  description: 'A research-led Asili Tech initiative to help South African small and micro businesses discover funding, procurement opportunities and business support.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/opportunities", "Asili Opportunities | Discover business opportunities", "A research-led Asili Tech initiative to help South African small and micro businesses discover funding, procurement opportunities and business support.", "/blog/asili-founder-johannesburg.webp", "website")
 const opportunityTypes = [
   { icon: Briefcase, title: 'Funding', body: 'Discover grants, finance programmes and other funding opportunities, with clear information about providers and eligibility.' },
   { icon: BookOpen, title: 'Procurement', body: 'Find public and private procurement opportunities and understand the requirements and important dates before applying.' },
@@ -47,7 +45,7 @@ export default function OpportunitiesPage() {
                   ['03', 'Take action', 'Continue with the original organisation offering the opportunity.'],
                 ].map(([number, title, body]) => <div key={number} className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.05] p-4"><span className="pt-0.5 text-sm font-extrabold tracking-[0.16em] text-asili-gold">{number}</span><div><h3 className="font-bold text-white">{title}</h3><p className="mt-1 text-sm leading-6 text-white/65">{body}</p></div></div>)}
               </div>
-              <p className="mt-5 text-xs leading-5 text-white/45">Illustrative concept only. No live listings or matching decisions are represented here.</p>
+              <p className="mt-5 text-xs leading-5 text-white/70">Illustrative concept only. No live listings or matching decisions are represented here.</p>
             </div>
           </div>
         </div>

@@ -3,11 +3,9 @@ import Link from 'next/link'
 import { ArrowRight, BadgeCheck, Briefcase, HeartHandshake, ShieldCheck, Sparkles, Users } from 'lucide-react'
 import { site } from '@/lib/site'
 
-export const metadata = {
-  title: 'SkillVault | A professional identity built around real work',
-  description: 'Discover the SkillVault vision: a services marketplace and independent professional record designed around skills, evidence of work and trusted customer relationships.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/skillvault", "SkillVault | A professional identity built around real work", "Discover the SkillVault vision: a services marketplace and independent professional record designed around skills, evidence of work and trusted customer relationships.", "/blog/skillvault-service-professional.webp", "website")
 const principles = [
   {
     icon: ShieldCheck,
@@ -68,7 +66,7 @@ export default function SkillVaultPage() {
           <div className="rounded-2xl border border-gray-200 bg-white p-6">
             <div className="flex h-11 w-11 items-center justify-center rounded-full bg-amber-50 text-asili-green"><Sparkles size={21} /></div>
             <h3 className="mt-4 text-lg font-bold text-asili-dark">Skills can be invisible</h3>
-            <p className="mt-2 text-sm leading-7 text-gray-600">A person's capability may be much stronger than the information available in a short profile or CV.</p>
+            <p className="mt-2 text-sm leading-7 text-gray-600">A person’s capability may be much stronger than the information available in a short profile or CV.</p>
           </div>
           <div className="rounded-2xl border border-gray-200 bg-white p-6">
             <div className="flex h-11 w-11 items-center justify-center rounded-full bg-amber-50 text-asili-green"><Users size={21} /></div>
@@ -78,7 +76,7 @@ export default function SkillVaultPage() {
           <div className="rounded-2xl border border-gray-200 bg-white p-6">
             <div className="flex h-11 w-11 items-center justify-center rounded-full bg-amber-50 text-asili-green"><Briefcase size={21} /></div>
             <h3 className="mt-4 text-lg font-bold text-asili-dark">Reputation is fragmented</h3>
-            <p className="mt-2 text-sm leading-7 text-gray-600">A professional's track record can be spread across platforms and personal networks, making it difficult to carry forward.</p>
+            <p className="mt-2 text-sm leading-7 text-gray-600">A professional’s track record can be spread across platforms and personal networks, making it difficult to carry forward.</p>
           </div>
         </div>
       </section>
@@ -88,7 +86,7 @@ export default function SkillVaultPage() {
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-asili-green">How the concept works</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-asili-dark md:text-4xl">A professional journey—not just a job listing.</h2>
-            <p className="mt-4 leading-7 text-gray-600">The proposed experience connects a professional's skills and work history with customer discovery and clear service agreements.</p>
+            <p className="mt-4 leading-7 text-gray-600">The proposed experience connects a professional’s skills and work history with customer discovery and clear service agreements.</p>
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
@@ -98,13 +96,13 @@ export default function SkillVaultPage() {
               ['04', 'Grow your reputation', 'Build a more useful professional story through fair, relevant and accountable records.'],
             ].map(([number, title, body]) => (
               <div key={number} className="rounded-2xl border border-amber-100 bg-white p-6 shadow-sm">
-                <p className="text-sm font-extrabold tracking-[0.18em] text-asili-gold">{number}</p>
+                <p className="text-sm font-extrabold tracking-[0.18em] text-amber-800">{number}</p>
                 <h3 className="mt-4 text-lg font-bold text-asili-dark">{title}</h3>
                 <p className="mt-2 text-sm leading-7 text-gray-600">{body}</p>
               </div>
             ))}
           </div>
-          <p className="mt-6 text-center text-xs leading-5 text-gray-500">Illustrative product journey. These capabilities are planned and remain subject to research, design and validation.</p>
+          <p className="mt-6 text-center text-xs leading-5 text-gray-600">Illustrative product journey. These capabilities are planned and remain subject to research, design and validation.</p>
         </div>
       </section>
 
@@ -113,7 +111,7 @@ export default function SkillVaultPage() {
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-asili-green">The Professional Passport</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-asili-dark md:text-4xl">A professional record that can grow beyond one platform.</h2>
-            <p className="mt-5 leading-8 text-gray-600">At the heart of SkillVault is the idea of a Professional Passport: a structured record of a person's skills, relevant evidence and work history. It is intended to remain independent, with professionals able to use and share relevant parts of their record in appropriate contexts.</p>
+            <p className="mt-5 leading-8 text-gray-600">At the heart of SkillVault is the idea of a Professional Passport: a structured record of a person’s skills, relevant evidence and work history. It is intended to remain independent, with professionals able to use and share relevant parts of their record in appropriate contexts.</p>
             <p className="mt-4 leading-8 text-gray-600">The aim is not to create a permanent score that defines a person. Records need context, consent, correction pathways and safeguards against unfair or misleading feedback.</p>
           </div>
           <div className="rounded-[2rem] border border-gray-200 bg-white p-6 shadow-sm md:p-8">
@@ -204,7 +202,7 @@ export default function SkillVaultPage() {
             <a href={`mailto:${site.email}?subject=SkillVault%20professional%20pilot`} className="inline-flex items-center justify-center gap-2 rounded-full bg-asili-gold px-6 py-3 font-bold text-asili-dark hover:bg-white">Express professional interest <ArrowRight size={17} /></a>
             <Link href="/collaborate" className="inline-flex items-center justify-center rounded-full border border-white/30 px-6 py-3 font-bold text-white hover:bg-white/10">Explore collaboration</Link>
           </div>
-          <p className="mt-6 text-xs text-white/45">SkillVault is a product concept under development. No live service is being offered yet.</p>
+          <p className="mt-6 text-xs text-white/70">SkillVault is a product concept under development. No live service is being offered yet.</p>
         </div>
       </section>
     </div>

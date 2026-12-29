@@ -1,10 +1,9 @@
 import Link from "next/link";
 
-export const metadata = {
-  title: "Research Note 005 | Asili Tech",
-  description:
-    "A proposed exploratory study of trust and evidence in Johannesburg’s independent handyman and minor home-repair services.",
-};
+import { pageMetadata } from '@/lib/metadata'
+
+export const metadata = pageMetadata("/research/005-worker-trust-study", "Research Note 005: What Makes a Worker Trustworthy?", "A proposed exploratory study of trust and evidence in Johannesburg’s independent handyman and minor home-repair services.", "/logo.png", "article")
+
 
 const groups = [
   {
@@ -28,7 +27,7 @@ const steps = [
 
 export default function ResearchNote005Page() {
   return (
-    <main className="bg-white text-slate-900">
+    <div className="bg-white text-slate-900">
       <section className="bg-[#123d31] text-white">
         <div className="mx-auto max-w-5xl px-6 py-16 md:px-10 md:py-24">
           <Link href="/research" className="text-sm font-medium text-emerald-200 hover:text-white">← Research library</Link>
@@ -130,6 +129,6 @@ export default function ResearchNote005Page() {
           <Link href="/research/004-beyond-credentials" className="mt-6 inline-flex rounded-lg bg-white px-5 py-3 text-sm font-semibold text-slate-950 hover:bg-emerald-50">Read Research Note 004</Link>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

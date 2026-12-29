@@ -3,11 +3,9 @@ import Link from 'next/link'
 import { ArrowRight, Briefcase, ShieldCheck, Wallet, Users } from 'lucide-react'
 import { site } from '@/lib/site'
 
-export const metadata = {
-  title: 'Products | Asili Tech',
-  description: 'Explore AMKA Finance and SkillVault, two product initiatives designed around financial understanding and professional opportunity.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/products", "Products", "Explore AMKA Finance, SkillVault and Asili Opportunities: three initiatives for financial visibility, trusted work and economic opportunity.", "/logo.png", "website")
 export default function Products() {
   return (
     <div>
@@ -28,7 +26,7 @@ export default function Products() {
             <p className="absolute bottom-6 left-6 rounded-full bg-white/90 px-4 py-2 text-xs font-bold uppercase tracking-wider text-asili-green">Financial intelligence</p>
           </div>
           <div className="flex flex-col justify-center p-8 md:p-12">
-            <div className="flex flex-wrap items-center gap-3"><span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">Early product initiative</span><span className="text-xs font-semibold uppercase tracking-wider text-gray-400">01 / AMKA</span></div>
+            <div className="flex flex-wrap items-center gap-3"><span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">Early product initiative</span><span className="text-xs font-semibold uppercase tracking-wider text-gray-600">01 / AMKA</span></div>
             <h2 className="mt-5 text-3xl font-bold tracking-tight md:text-4xl">AMKA Finance</h2>
             <p className="mt-5 leading-8 text-gray-600">AMKA is a WhatsApp-first financial assistant for people in the informal economy. The product direction is to make it easier to record income and expenses, understand cash flow across activities and make decisions using a clearer picture of their finances.</p>
             <p className="mt-4 leading-8 text-gray-600">The longer-term ambition is to turn consented, appropriately protected financial records into useful insights. Any financial or credit-related use must be developed with suitable safeguards and partners; AMKA does not promise access to loans or improved credit outcomes.</p>
@@ -69,7 +67,7 @@ export default function Products() {
             <p className="absolute bottom-6 left-6 rounded-full bg-white/90 px-4 py-2 text-xs font-bold uppercase tracking-wider text-asili-green">Professional identity & opportunity</p>
           </div>
           <div className="flex flex-col justify-center p-8 md:p-12">
-            <div className="flex flex-wrap items-center gap-3"><span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-800">MVP definition and validation</span><span className="text-xs font-semibold uppercase tracking-wider text-gray-400">02 / SKILLVAULT</span></div>
+            <div className="flex flex-wrap items-center gap-3"><span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-800">MVP definition and validation</span><span className="text-xs font-semibold uppercase tracking-wider text-gray-600">02 / SKILLVAULT</span></div>
             <h2 className="mt-5 text-3xl font-bold tracking-tight md:text-4xl">SkillVault</h2>
             <p className="mt-5 leading-8 text-gray-600">SkillVault is being designed as a services marketplace and digital professional identity platform. It will help customers discover and engage service professionals while helping workers build a credible record of skills, portfolio evidence, completed engagements and customer feedback.</p>
             <p className="mt-4 leading-8 text-gray-600">The first pilot is focused on personal services—hair, beauty and grooming professionals—in a limited Johannesburg area. The planned core journey is professional profile → customer request → application → selection and agreement → communication → completion → eligible feedback.</p>
@@ -80,7 +78,7 @@ export default function Products() {
                 <p className="text-xs font-bold uppercase tracking-[0.16em] text-asili-green">The SkillVault idea</p>
                 <span className="rounded-full bg-white px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-amber-800">Illustrative journey</span>
               </div>
-              <p className="mt-2 text-sm leading-6 text-gray-600">A professional's work and reputation can tell a richer story than a CV alone.</p>
+              <p className="mt-2 text-sm leading-6 text-gray-600">A professional’s work and reputation can tell a richer story than a CV alone.</p>
               <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
                 <div className="rounded-xl bg-white p-3 text-center shadow-sm">
                   <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-amber-100 text-asili-green"><Users size={19} /></div>
@@ -115,7 +113,7 @@ export default function Products() {
             <p className="absolute bottom-6 left-6 rounded-full bg-white/90 px-4 py-2 text-xs font-bold uppercase tracking-wider text-asili-green">Business opportunity discovery</p>
           </div>
           <div className="flex flex-col justify-center p-8 md:p-12">
-            <div className="flex flex-wrap items-center gap-3"><span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">Research & early development</span><span className="text-xs font-semibold uppercase tracking-wider text-gray-400">03 / ASILI OPPORTUNITIES</span></div>
+            <div className="flex flex-wrap items-center gap-3"><span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">Research & early development</span><span className="text-xs font-semibold uppercase tracking-wider text-gray-600">03 / ASILI OPPORTUNITIES</span></div>
             <h2 className="mt-5 text-3xl font-bold tracking-tight md:text-4xl">Asili Opportunities</h2>
             <p className="mt-5 leading-8 text-gray-600">Asili Opportunities is a discovery platform being developed to help small and micro businesses find relevant funding, procurement opportunities and business support. The aim is to reduce the effort spent searching across disconnected sources and make important information easier to assess.</p>
             <p className="mt-4 leading-8 text-gray-600">The product direction centres on open browsing, transparent rule-based matching and clear listing information: who provides the opportunity, who may qualify, key dates, source links and when the information was last checked.</p>

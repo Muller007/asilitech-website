@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export const metadata = {
-  title: "Research Note 003: Financial Literacy and Spaza Shop Decisions | Asili Tech",
-  description: "A critical reading of 2026 South African research on financial literacy, record-keeping, financing and investment decisions among spaza shop owners.",
-};
+import { pageMetadata } from '@/lib/metadata'
+
+export const metadata = pageMetadata("/research/003-financial-literacy-and-spaza-shops", "Research Note 003: Financial Literacy and Spaza Shop Decisions", "A critical reading of 2026 South African research on financial literacy, record-keeping, financing and investment decisions among spaza shop owners.", "/logo.png", "article")
+
 
 const Section = ({ title, children }: { title: string; children: React.ReactNode }) => (
   <section className="mt-12">
@@ -23,7 +23,7 @@ const Finding = ({ value, label, detail }: { value: string; label: string; detai
 
 export default function FinancialLiteracyNote003() {
   return (
-    <main className="bg-white text-slate-900">
+    <div className="bg-white text-slate-900">
       <article className="mx-auto max-w-6xl px-6 py-12 md:px-10 md:py-16">
         <Link href="/research" className="text-sm font-semibold text-emerald-700 hover:underline">← Back to Research</Link>
         <header className="mt-8 overflow-hidden rounded-[2rem] bg-[#10251f] text-white shadow-xl">
@@ -167,6 +167,6 @@ export default function FinancialLiteracyNote003() {
           <p className="mt-4">Research note status: critical analysis of published research. This is not original empirical research by Asili Tech, a validated AMKA feature specification or a claim of product impact.</p>
         </footer>
       </article>
-    </main>
+    </div>
   );
 }

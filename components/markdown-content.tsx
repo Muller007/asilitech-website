@@ -47,10 +47,10 @@ export default function MarkdownContent({ content }: { content: string }) {
       const level = heading[1].length;
       const className = level === 1 ? "text-3xl font-bold text-asili-dark" : level === 2 ? "text-2xl font-bold text-asili-dark" : level === 3 ? "text-xl font-semibold text-asili-dark" : "text-lg font-semibold text-asili-dark";
       const children = inline(heading[2]);
-      if (level === 1) blocks.push(<h1 key={blocks.length} className={className}>{children}</h1>);
-      else if (level === 2) blocks.push(<h2 key={blocks.length} className={className}>{children}</h2>);
-      else if (level === 3) blocks.push(<h3 key={blocks.length} className={className}>{children}</h3>);
-      else blocks.push(<h4 key={blocks.length} className={className}>{children}</h4>);
+      if (level === 1) blocks.push(<h2 key={blocks.length} className={className}>{children}</h2>);
+      else if (level === 2) blocks.push(<h3 key={blocks.length} className={className}>{children}</h3>);
+      else if (level === 3) blocks.push(<h4 key={blocks.length} className={className}>{children}</h4>);
+      else blocks.push(<h5 key={blocks.length} className={className}>{children}</h5>);
       i++;
       continue;
     }

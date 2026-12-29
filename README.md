@@ -1,64 +1,31 @@
-# Asili Tech website content update
+# Asili Tech website
 
-This update is written for the repository's existing stack:
-- Next.js 14
-- React 18
-- TypeScript
-- Tailwind CSS
-- GitHub + Vercel deployment
+Public, research-led website for Asili Tech. This repository contains public product information for AMKA Finance, SkillVault and Asili Opportunities, research notes, founder insights, and a read-only Command Centre publishing integration.
 
-## Files to replace
+## Development and verification
 
-Copy the files in this bundle into the matching paths in your repository:
+The application uses Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 3. Use Node.js 22.18+ (Node 24 is also supported).
 
-- `app/page.tsx`
-- `app/about/page.tsx`
-- `app/products/page.tsx`
-- `app/progress/page.tsx`
-- `app/collaborate/page.tsx`
-- `lib/site.ts`
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
 
-No new dependencies are required. Existing shared components, navigation, layout, styling tokens and Tailwind configuration are retained.
+To run the HTTP smoke suite, first run `npm run start` against a built application in one terminal, then run `npm run smoke` in another. Set `SMOKE_ORIGIN` if it is not running at `http://127.0.0.1:3000`.
 
-## Apply the update
+## Deployment
 
-1. Download and extract this ZIP.
-2. In your local clone of `Muller007/asilitech-website`, replace the six files above.
-3. Run `npm install` if needed.
-4. Run `npm run build`.
-5. Review all pages locally with `npm run dev`.
-6. Commit and push to the GitHub `main` branch.
-7. Vercel should automatically build and deploy if the repository is already connected.
+1. Connect this existing repository to the Asili Tech Vercel project; use Node.js 22 or 24 and the Next.js framework preset.
+2. Set `NEXT_PUBLIC_SITE_URL` to the actual canonical production origin (the existing default is `https://asilitech.com`). Ensure the canonical host is connected and redirects are configured before indexing it.
+3. For live publishing, set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` to the **same existing Supabase project** used by the private Asili Tech Command Centre. The previously used `NEXT_PUBLIC_SUPABASE_ANON_KEY` is supported for legacy integrations. Never set a privileged secret key in any NEXT_PUBLIC variable.
+4. Redeploy after changing build-time environment variables. Review the Vercel preview first before merging to main.
 
-## Important checks before deployment
+The public website remains useful if the CMS is not configured or is temporarily unavailable. Publicly published news, notes and milestones are read from `public_content`. List queries request metadata, not article bodies; detail routes query a single slug. The public-only anonymous read policy in the Command Centre database is the authorization boundary. The website has no write access or private Command Centre login.
 
-- Confirm `hello@asilitech.com` is monitored.
-- Confirm that the statements about AMKA's current implementation and testing are accurate before adding detailed claims elsewhere.
-- The update deliberately describes SkillVault as being in product definition and MVP planning, not as a live beta.
-- The update does not claim that the parent venture is a registered legal entity or that either product has launched.
-- Confirm the public wording about your degree and current MSc enrolment is accurate.
-- If you later have a real SkillVault landing page or waitlist, set `skillVaultUrl` in `lib/site.ts` to that exact URL.
+The homepage displays up to three latest updates. The updates list, sitemap and site search include up to the 100 most recent eligible rows (static pages are always indexed). All listings revalidate every 60 seconds. Previously cached public pages can survive transient fetch failures; do not publish sensitive data, and use explicit cache invalidation/redeployment when urgent removal is necessary. Nothing on this website should be treated as confidential once published.
 
-## Content strategy
-
-The revised site positions Asili Tech around economic participation:
-- AMKA Finance: financial understanding and income records.
-- SkillVault: professional identity, work evidence, customer discovery and opportunity.
-
-It keeps the products distinct while explaining their shared purpose. It also changes the collaboration page to invite personal-service professionals and potential customers for the SkillVault pilot.
-
-
-## Supabase-published website updates
-
-The public website can display content created in the private Asili Tech Command Centre.
-
-Add these environment variables to the Vercel project for this website (and to a local `.env.local` when developing):
-
-- `NEXT_PUBLIC_SUPABASE_URL`: the Supabase project URL.
-- `NEXT_PUBLIC_SUPABASE_ANON_KEY`: the Supabase anon/publishable key.
-
-Use the same Supabase project connected to the private Command Centre. The website reads from `public_content` through the anonymous REST API and requests only rows where `status = published` and `visibility = public`. Supabase Row Level Security remains the security boundary. Never add a `service_role` key to this website.
-
-Published entries appear in the homepage's latest-updates section, at `/updates`, and on their own `/updates/[slug]` page. Existing homepage, product, research and progress content remains in place as a fallback; this first integration is additive and does not replace those sections.
-
-The content fetch revalidates every 60 seconds. If the environment variables are not configured or Supabase is temporarily unavailable, the rest of the website continues to render and the updates list shows its empty state.
+See [website quality audit and CMS verification](docs/website-quality-audit.md) for the audit and live connection verification checklist.

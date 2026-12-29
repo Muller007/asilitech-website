@@ -1,10 +1,9 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
-export const metadata = {
-  title: 'Ideas & Updates | Asili Tech',
-  description: 'Founder notes and practical perspectives on economic participation, informal work, financial visibility and trusted digital services in Africa.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/blog", "Insights & founder notes", "Founder notes and practical perspectives on economic participation, informal work, financial visibility and trusted digital services in Africa.", "/logo.png", "website")
 const posts = [
   { href: '/blog/why-im-building-asili-tech', image: '/blog/asili-founder-johannesburg.webp', alt: 'Johannesburg skyline at sunset', date: 'November 2026', category: 'Founder story', title: 'Why I’m building Asili Tech: infrastructure for economic participation', summary: 'The thinking behind Asili Tech, and why financial visibility and professional credibility belong in the same conversation.', readTime: '5 min read' },
   { href: '/blog/why-skills-need-proof-not-just-promotion', image: '/blog/skillvault-service-professional.webp', alt: 'A service professional working with a customer in a salon', date: 'November 2026', category: 'SkillVault · Future of work', title: 'Skills need proof, not just promotion', summary: 'Why capable service professionals need more than word-of-mouth: a trusted way to show what they do, how they work and what they have completed.', readTime: '6 min read' },
@@ -30,7 +29,7 @@ export default function Blog() {
           {posts.map((post) => (
             <Link key={post.href} href={post.href} className="card group block overflow-hidden p-0 transition hover:-translate-y-1 hover:border-asili-gold">
               <div className="aspect-[16/9] overflow-hidden bg-gray-100">
-                <img src={post.image} alt={post.alt} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                <Image src={post.image} alt={post.alt} width={1200} height={675} sizes="(max-width: 768px) 100vw, 33vw" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
               </div>
               <div className="p-5">
                 <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-gray-500"><span>{post.date}</span><span aria-hidden="true">·</span><span>{post.category}</span><span aria-hidden="true">·</span><span>{post.readTime}</span></div>

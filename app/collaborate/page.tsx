@@ -1,7 +1,8 @@
 import { site } from '@/lib/site'
 
-export const metadata = { title: 'Collaborate | Asili Tech' }
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/collaborate", "Collaborate", "Connect with Asili Tech to share feedback, take part in product validation or explore research and ecosystem collaborations.", "/logo.png", "website")
 const groups = [
   {
     title: 'Personal-service professionals',
