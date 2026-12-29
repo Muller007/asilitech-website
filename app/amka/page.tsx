@@ -3,11 +3,9 @@ import Link from 'next/link'
 import { ArrowRight, Mic, BookOpen, BrainCircuit, CheckCircle2, MessageCircle, ShieldCheck, Wallet, LineChart, Users, Eye } from 'lucide-react'
 import { site } from '@/lib/site'
 
-export const metadata = {
-  title: 'AMKA Finance | Wake Up Your Money',
-  description: 'AMKA is an early-stage, WhatsApp-first financial intelligence initiative designed around the realities of informal and multi-income work in Africa.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/amka", "AMKA Finance | Wake Up Your Money", "AMKA is an early-stage, WhatsApp-first financial intelligence initiative designed around the realities of informal and multi-income work in Africa.", "/blog/amka-market-business.webp", "website")
 const capabilities = [
   { icon: Wallet, title: 'Capture the everyday', body: 'A simple way to record money coming in and going out across trading, services, casual work and other activities.' },
   { icon: LineChart, title: 'See the bigger picture', body: 'Bring scattered activity into a clearer view of cash flow, business costs and patterns over time.' },
@@ -63,7 +61,7 @@ export default function AmkaPage() {
             ['Scattered records', 'Receipts, chats, memory, cash and bank notifications.'],
             ['Blurred boundaries', 'Business costs and household spending can overlap.'],
             ['Hard decisions', 'Without a clear picture, planning can become guesswork.'],
-          ].map(([title, body], i) => <div key={title} className="rounded-2xl border border-gray-200 bg-white p-6"><p className="text-sm font-extrabold tracking-[0.16em] text-asili-gold">0{i + 1}</p><h3 className="mt-4 text-lg font-bold text-asili-dark">{title}</h3><p className="mt-2 text-sm leading-7 text-gray-600">{body}</p></div>)}
+          ].map(([title, body], i) => <div key={title} className="rounded-2xl border border-gray-200 bg-white p-6"><p className="text-sm font-extrabold tracking-[0.16em] text-amber-800">0{i + 1}</p><h3 className="mt-4 text-lg font-bold text-asili-dark">{title}</h3><p className="mt-2 text-sm leading-7 text-gray-600">{body}</p></div>)}
         </div>
       </section>
 
@@ -71,14 +69,14 @@ export default function AmkaPage() {
         <div className="section-container max-w-7xl py-16 md:py-20">
           <div className="mx-auto max-w-3xl text-center"><p className="text-xs font-bold uppercase tracking-[0.2em] text-asili-green">The proposed experience</p><h2 className="mt-4 text-3xl font-bold tracking-tight text-asili-dark md:text-4xl">From everyday entries to better understanding.</h2><p className="mt-4 leading-7 text-gray-600">The initial direction is conversational and mobile-first. The aim is to make useful financial records easier to keep, then help people understand what those records may be telling them.</p></div>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
-            {capabilities.map(({ icon: Icon, title, body }, i) => <article key={title} className="rounded-2xl border border-amber-100 bg-white p-7 shadow-sm"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-asili-green"><Icon size={23} /></div><p className="mt-6 text-xs font-bold uppercase tracking-[0.16em] text-asili-gold">0{i + 1}</p><h3 className="mt-2 text-xl font-bold text-asili-dark">{title}</h3><p className="mt-3 text-sm leading-7 text-gray-600">{body}</p></article>)}
+            {capabilities.map(({ icon: Icon, title, body }, i) => <article key={title} className="rounded-2xl border border-amber-100 bg-white p-7 shadow-sm"><div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-asili-green"><Icon size={23} /></div><p className="mt-6 text-xs font-bold uppercase tracking-[0.16em] text-amber-800">0{i + 1}</p><h3 className="mt-2 text-xl font-bold text-asili-dark">{title}</h3><p className="mt-3 text-sm leading-7 text-gray-600">{body}</p></article>)}
           </div>
           <div className="mt-8 rounded-2xl border border-amber-100 bg-white p-6 md:p-8">
             <div className="flex flex-wrap items-center justify-between gap-3"><div><p className="text-xs font-bold uppercase tracking-[0.16em] text-asili-green">Illustrative conversation</p><h3 className="mt-1 text-xl font-bold text-asili-dark">Simple enough to start with a message.</h3></div><span className="rounded-full bg-asili-cream px-3 py-1 text-xs font-bold text-amber-900">Concept example</span></div>
             <div className="mx-auto mt-6 max-w-xl space-y-3 rounded-2xl bg-[#f3f5f1] p-4 sm:p-6">
-              <div className="ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-[#d9f4d2] p-4 text-sm text-gray-800 shadow-sm"><p className="text-[10px] font-bold uppercase tracking-wider text-gray-500">You · Example</p><p className="mt-1">Sold R650 today. Spent R180 on stock and R40 on transport.</p></div>
+              <div className="ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-[#d9f4d2] p-4 text-sm text-gray-800 shadow-sm"><p className="text-[10px] font-bold uppercase tracking-wider text-gray-600">You · Example</p><p className="mt-1">Sold R650 today. Spent R180 on stock and R40 on transport.</p></div>
               <div className="max-w-[88%] rounded-2xl rounded-bl-sm bg-white p-4 text-sm text-gray-800 shadow-sm"><p className="text-[10px] font-bold uppercase tracking-wider text-asili-green">AMKA · Concept response</p><p className="mt-1">You recorded R650 income and R220 in costs. That leaves R430 before any other expenses. Would you like to add another cost?</p></div>
-              <p className="px-2 text-center text-[11px] leading-5 text-gray-500">Illustrative dialogue only. It is not a live WhatsApp bot or a promise of current functionality.</p>
+              <p className="px-2 text-center text-[11px] leading-5 text-gray-600">Illustrative dialogue only. It is not a live WhatsApp bot or a promise of current functionality.</p>
             </div>
           </div>
         </div>

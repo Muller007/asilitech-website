@@ -1,11 +1,10 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { site } from '@/lib/site'
 
-export const metadata = {
-  title: 'Making income visible | Asili Tech',
-  description: 'Why simple, consistent income and expense records can help people with multiple income streams understand their cash flow.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/blog/making-income-visible", "Making income visible", "Why simple, consistent income and expense records can help people with multiple income streams understand their cash flow.", "/blog/amka-market-business.webp", "article")
 export default function Post() {
   return (
     <article>
@@ -17,7 +16,7 @@ export default function Post() {
         </div>
       </header>
       <div className="section-container max-w-4xl pt-8">
-        <img src="/blog/amka-market-business.webp" alt="A small market business owner using a smartphone" className="aspect-[16/9] w-full rounded-2xl object-cover shadow-sm" fetchPriority="high" />
+        <Image width={1200} height={675} sizes="(max-width: 768px) 100vw, 768px" src="/blog/amka-market-business.webp" alt="A small market business owner using a smartphone" className="aspect-[16/9] w-full rounded-2xl object-cover shadow-sm" priority />
       </div>
       <div className="section-container prose-body max-w-3xl py-16">
         <p>Imagine earning money from three different activities in the same week. You sell food on some days, take on occasional cleaning work and receive payments for a service you provide from home. Money comes in at different times, and expenses are paid in cash, by bank transfer or through a mobile wallet.</p>

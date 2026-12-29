@@ -1,10 +1,8 @@
 import { site } from '@/lib/site'
 
-export const metadata = {
-  title: 'Progress | Asili Tech',
-  description: 'A transparent view of Asili Tech product definition, research and validation work.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/progress", "Progress", "A transparent view of Asili Tech product definition, research and validation work.", "/logo.png", "website")
 const done = [
   'Asili Tech public website and product information established',
   'AMKA financial intelligence concept and initial implementation work explored',

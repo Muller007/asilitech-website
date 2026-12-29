@@ -1,11 +1,10 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { site } from '@/lib/site'
 
-export const metadata = {
-  title: 'Why I’m building Asili Tech | Asili Tech',
-  description: 'The founder story behind Asili Tech and its work on financial visibility, professional identity and economic participation.',
-}
+import { pageMetadata } from '@/lib/metadata'
 
+export const metadata = pageMetadata("/blog/why-im-building-asili-tech", "Why I’m building Asili Tech", "The founder story behind Asili Tech and its work on financial visibility, professional identity and economic participation.", "/blog/asili-founder-johannesburg.webp", "article")
 export default function Post() {
   return (
     <article>
@@ -17,7 +16,7 @@ export default function Post() {
         </div>
       </header>
       <div className="section-container max-w-4xl pt-8">
-        <img src="/blog/asili-founder-johannesburg.webp" alt="Johannesburg skyline at sunset" className="aspect-[16/9] w-full rounded-2xl object-cover shadow-sm" fetchPriority="high" />
+        <Image width={1200} height={675} sizes="(max-width: 768px) 100vw, 768px" src="/blog/asili-founder-johannesburg.webp" alt="Johannesburg skyline at sunset" className="aspect-[16/9] w-full rounded-2xl object-cover shadow-sm" priority />
       </div>
       <div className="section-container prose-body max-w-3xl py-16">
         <p>I started Asili Tech with a question: what would technology look like if it began with the realities of how people across Africa actually work, earn and build livelihoods?</p>
@@ -27,7 +26,7 @@ export default function Post() {
         <h2 className="mb-4 mt-12">Two products, one broader purpose</h2>
         <p><strong>AMKA</strong> explores the financial side of this challenge. It is being developed as a WhatsApp-first financial assistant that can help people keep track of income and expenses and build a clearer picture of cash flow. The starting point is deliberately practical: useful records and better visibility, not promises of loans, credit approval or instant financial transformation.</p>
         <p><strong>SkillVault</strong> explores the professional side. It is being shaped as a services marketplace and digital work identity for people whose skills are often demonstrated through completed jobs, customer relationships and reputation rather than formal CVs. The initial product direction is focused on personal services, including hair, beauty and grooming professionals, with a limited Johannesburg pilot planned before any wider expansion.</p>
-        <p>The products address different moments in a person's economic life. AMKA asks how someone can better understand the money they earn. SkillVault asks how someone can make their capabilities easier to discover, assess and trust. Both begin with a simple belief: people should not have to be invisible because their work does not fit a conventional system.</p>
+        <p>The products address different moments in a person’s economic life. AMKA asks how someone can better understand the money they earn. SkillVault asks how someone can make their capabilities easier to discover, assess and trust. Both begin with a simple belief: people should not have to be invisible because their work does not fit a conventional system.</p>
         <h2 className="mb-4 mt-12">Build carefully, learn honestly</h2>
         <p>I am a Computer Science graduate from the University of the People and am pursuing an MSc in Financial Engineering at WorldQuant University. My interests include applied AI, financial engineering and data-driven tools. That background shapes how I approach the work, but it does not replace the need to listen to users, test assumptions and measure whether a product is genuinely useful.</p>
         <p>Asili Tech is still early. AMKA and SkillVault are at different stages of development and validation; neither should be mistaken for a fully launched, Africa-wide service. We are defining the problems, refining product requirements and looking for the right people and communities with whom to test the ideas responsibly.</p>

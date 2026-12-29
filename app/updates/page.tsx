@@ -1,14 +1,15 @@
 import Link from "next/link";
 import Image from "next/image";
-import { getPublishedContent } from "@/lib/content";
+import { listPublishedContent } from "@/lib/content";
 
-export const metadata = {
-  title: "Updates | Asili Tech",
-  description: "Published news, research notes and progress from Asili Tech.",
-};
+import { pageMetadata } from '@/lib/metadata'
+
+export const revalidate = 60
+export const metadata = pageMetadata("/updates", "Updates", "Published news, research notes and progress from Asili Tech.", "/logo.png", "website")
+
 
 export default async function UpdatesPage() {
-  const items = await getPublishedContent();
+  const { items, status } = await listPublishedContent();
 
   return (
     <div>
@@ -67,9 +68,9 @@ export default async function UpdatesPage() {
       <section className="section-container py-8">
         {items.length === 0 ? (
           <div className="card">
-            <h2 className="mb-3">No updates published yet</h2>
+            <h2 className="mb-3">{status === "available" ? "No updates published yet" : "Live updates are temporarily unavailable"}</h2>
             <p className="text-gray-600">
-              New public updates will appear here when they have been reviewed and published.
+              {status === "available" ? "New public updates will appear here when they have been reviewed and published." : "Browse our research notes, product information and progress while the publishing service reconnects."}
             </p>
           </div>
         ) : (

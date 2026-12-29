@@ -1,10 +1,9 @@
 import Link from "next/link";
 
-export const metadata = {
-  title: "Research Note 001: Livelihood Diversity | Asili Tech",
-  description:
-    "A literature analysis of rural livelihood diversification and its implications for research into informal work, AMKA and SkillVault.",
-};
+import { pageMetadata } from '@/lib/metadata'
+
+export const metadata = pageMetadata("/research/001-livelihood-diversity", "Research Note 001: Livelihood Diversity", "A literature analysis of rural livelihood diversification and its implications for research into informal work, AMKA and SkillVault.", "/logo.png", "article")
+
 
 const Section = ({ title, children }: { title: string; children: React.ReactNode }) => (
   <section className="mt-12">
@@ -15,7 +14,7 @@ const Section = ({ title, children }: { title: string; children: React.ReactNode
 
 export default function LivelihoodDiversityNote() {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
       <article className="mx-auto max-w-4xl px-6 py-14 md:px-10 md:py-20">
         <Link href="/research" className="text-sm font-semibold text-emerald-700 hover:underline">← Back to Research</Link>
         <header className="mt-8 border-b border-slate-200 pb-10">
@@ -30,12 +29,12 @@ export default function LivelihoodDiversityNote() {
         </header>
 
         <div className="mt-8 rounded-2xl border border-emerald-100 bg-emerald-50/60 p-6 text-sm leading-7 text-slate-700">
-          <strong className="text-slate-950">Reading this note:</strong> Sections describing Ellis's argument are source-derived summaries. Sections labelled as Asili Tech interpretation or hypotheses are proposed product-research directions, not findings from the paper or validated product requirements.
+          <strong className="text-slate-950">Reading this note:</strong> Sections describing Ellis’s argument are source-derived summaries. Sections labelled as Asili Tech interpretation or hypotheses are proposed product-research directions, not findings from the paper or validated product requirements.
         </div>
 
         <Section title="1. Purpose and source">
-          <p>This note examines Ellis's account of livelihood diversification and asks what it can teach Asili Tech about the economic realities its products seek to serve. It does not claim that Asili Tech has validated the paper's propositions among South African users.</p>
-          <p>Ellis's 1999 paper is a conceptual and policy-oriented synthesis drawing on a range of published and unpublished sources. It is not a single experiment or a systematic review under a modern protocol. Its primary focus is rural households. The framework may also illuminate urban survival strategies, but rural findings should not automatically be generalised to urban informal workers.</p>
+          <p>This note examines Ellis’s account of livelihood diversification and asks what it can teach Asili Tech about the economic realities its products seek to serve. It does not claim that Asili Tech has validated the paper’s propositions among South African users.</p>
+          <p>Ellis’s 1999 paper is a conceptual and policy-oriented synthesis drawing on a range of published and unpublished sources. It is not a single experiment or a systematic review under a modern protocol. Its primary focus is rural households. The framework may also illuminate urban survival strategies, but rural findings should not automatically be generalised to urban informal workers.</p>
           <ul className="list-disc space-y-2 pl-6">
             <li><a className="text-emerald-700 underline" href="https://odi.org/en/publications/rural-livelihood-diversity-in-developing-countries-evidence-and-policy-implications/" target="_blank" rel="noreferrer">Official ODI publication record</a></li>
             <li><a className="text-emerald-700 underline" href="https://media.odi.org/documents/2881.pdf" target="_blank" rel="noreferrer">Original paper PDF</a></li>
@@ -82,7 +81,7 @@ export default function LivelihoodDiversityNote() {
             <li>Human capital, education and skills.</li>
             <li>Infrastructure such as roads, power and communications.</li>
             <li>Appropriate access to credit.</li>
-            <li>Women's assets, rights and participation.</li>
+            <li>Women’s assets, rights and participation.</li>
             <li>Safety nets and the conditions governing access to livelihood opportunities.</li>
           </ul>
           <p>These are policy themes from a 1999 paper. They should be checked against current South African evidence before being used as contemporary claims.</p>
@@ -96,7 +95,7 @@ export default function LivelihoodDiversityNote() {
         </Section>
 
         <Section title="8. What this may mean for SkillVault">
-          <p><strong>Asili Tech interpretation:</strong> A varied livelihood portfolio may include different services, short engagements and informal work histories. A conventional CV or single occupation label may not represent the breadth of a worker's capabilities and evidence.</p>
+          <p><strong>Asili Tech interpretation:</strong> A varied livelihood portfolio may include different services, short engagements and informal work histories. A conventional CV or single occupation label may not represent the breadth of a worker’s capabilities and evidence.</p>
           <p>SkillVault could investigate profiles that present skills, service categories, work samples, completed engagements, verifiable references and customer feedback—with safeguards against abuse and unfair exclusion.</p>
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-7"><strong>Hypothesis SKILLVAULT-01:</strong> Evidence-based professional profiles may reduce information gaps between workers and prospective customers where conventional qualifications or formal employment histories are limited.</div>
           <p>Customer trust, fairness of ratings, newcomer participation and effects on access to paid work remain untested questions.</p>
@@ -116,7 +115,7 @@ export default function LivelihoodDiversityNote() {
             <li>What financial information do users already record, where and for whom?</li>
             <li>What evidence do customers use to assess informal service providers?</li>
             <li>Which verification and reputation mechanisms build trust without excluding capable newcomers?</li>
-            <li>What current South African evidence should be reviewed before translating Ellis's 1999 discussion into product decisions?</li>
+            <li>What current South African evidence should be reviewed before translating Ellis’s 1999 discussion into product decisions?</li>
           </ol>
         </Section>
 
@@ -124,7 +123,7 @@ export default function LivelihoodDiversityNote() {
           <ol className="list-decimal space-y-2 pl-6">
             <li>Review recent South African and regional literature on informal livelihoods, micro-enterprises, financial management, work platforms and trust.</li>
             <li>Conduct appropriately approved exploratory interviews or participatory research with diverse workers and customers.</li>
-            <li>Test whether activity-based records and evidence-based profiles reflect users' needs and language.</li>
+            <li>Test whether activity-based records and evidence-based profiles reflect users’ needs and language.</li>
             <li>Evaluate prototypes for comprehension, usability, data burden, trust, fairness and unintended consequences.</li>
             <li>Only with a suitable design and permissions, investigate whether product use changes relevant decisions or outcomes.</li>
           </ol>
@@ -137,10 +136,10 @@ export default function LivelihoodDiversityNote() {
             <li>Its main focus is rural livelihoods, not specifically South African urban informal enterprises.</li>
             <li>It is not a causal evaluation of digital financial products or services marketplaces.</li>
             <li>The mechanisms described are analytical lenses, not universal explanations.</li>
-            <li>Asili Tech's hypotheses are proposals for investigation, not validated requirements or proven impact claims.</li>
+            <li>Asili Tech’s hypotheses are proposals for investigation, not validated requirements or proven impact claims.</li>
           </ul>
           <p className="text-lg font-medium text-slate-900">Understand the livelihood portfolio before designing the tool.</p>
-          <p>A person's economic life may involve several activities, assets, relationships, constraints and risks. Asili Tech should avoid treating informal workers as a homogeneous category or assuming that more data, more income sources, more ratings or more optimisation automatically produces better outcomes.</p>
+          <p>A person’s economic life may involve several activities, assets, relationships, constraints and risks. Asili Tech should avoid treating informal workers as a homogeneous category or assuming that more data, more income sources, more ratings or more optimisation automatically produces better outcomes.</p>
         </Section>
 
         <footer className="mt-14 border-t border-slate-200 pt-8 text-sm leading-7 text-slate-600">
@@ -150,6 +149,6 @@ export default function LivelihoodDiversityNote() {
           <p className="mt-4">Research note status: exploratory literature analysis. This is not an institutional research approval, completed empirical study or statement of established product impact.</p>
         </footer>
       </article>
-    </main>
+    </div>
   );
 }

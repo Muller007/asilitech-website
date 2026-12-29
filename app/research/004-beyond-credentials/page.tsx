@@ -1,10 +1,9 @@
 import Link from "next/link";
 
-export const metadata = {
-  title: "Research Note 004: Beyond Credentials | Asili Tech",
-  description:
-    "A critical evidence review of skills, work evidence and trust in South Africa’s informal service economy, with a proposed research agenda for SkillVault.",
-};
+import { pageMetadata } from '@/lib/metadata'
+
+export const metadata = pageMetadata("/research/004-beyond-credentials", "Research Note 004: Beyond Credentials", "A critical evidence review of skills, work evidence and trust in South Africa’s informal service economy, with a proposed research agenda for SkillVault.", "/logo.png", "article")
+
 
 const Section = ({ title, children }: { title: string; children: React.ReactNode }) => (
   <section className="mt-12">
@@ -22,7 +21,7 @@ const Finding = ({ label, detail }: { label: string; detail: string }) => (
 
 export default function ResearchNote004() {
   return (
-    <main className="bg-white text-slate-900">
+    <div className="bg-white text-slate-900">
       <article className="mx-auto max-w-5xl px-6 py-14 md:px-10 md:py-20">
         <Link href="/research" className="text-sm font-semibold text-emerald-700 hover:underline">← Back to Research</Link>
         <header className="mt-8 border-b border-slate-200 pb-10">
@@ -167,6 +166,6 @@ export default function ResearchNote004() {
           <strong className="text-slate-900">Research integrity statement:</strong> This note was prepared by Asili Tech as a critical synthesis of selected public sources. It is not peer-reviewed, does not represent an official position of the cited organisations, and contains no original participant data. All product implications and proposed propositions are Asili Tech hypotheses requiring validation.
         </div>
       </article>
-    </main>
+    </div>
   );
 }

@@ -1,10 +1,9 @@
 import Link from "next/link";
 
-export const metadata = {
-  title: "Research Note 002: Household Livelihood Diversification | Asili Tech",
-  description:
-    "A critical analysis of household livelihood diversification research, connected to South African informal-business evidence and Asili Tech’s research aims.",
-};
+import { pageMetadata } from '@/lib/metadata'
+
+export const metadata = pageMetadata("/research/002-household-livelihood-diversification", "Research Note 002: Household Livelihood Diversification", "A critical analysis of household livelihood diversification research, connected to South African informal-business evidence and Asili Tech’s research aims.", "/logo.png", "article")
+
 
 const Metric = ({ value, label, detail }: { value: string; label: string; detail: string }) => (
   <div className="rounded-2xl border border-slate-200 bg-white p-5">
@@ -38,7 +37,7 @@ function Bar({ label, value, note }: { label: string; value: number; note: strin
 
 export default function LivelihoodDiversityNote002() {
   return (
-    <main className="bg-white">
+    <div className="bg-white">
       <article className="mx-auto max-w-5xl px-6 py-14 md:px-10 md:py-20">
         <Link href="/research" className="text-sm font-semibold text-emerald-700 hover:underline">← Back to Research</Link>
         <header className="mt-8 border-b border-slate-200 pb-10">
@@ -105,7 +104,7 @@ export default function LivelihoodDiversityNote002() {
             </div>
             <p className="mt-5 text-xs leading-5 text-slate-500">Bars represent separate reported sample proportions. They are not parts of a single 100% composition and should not be added together.</p>
           </div>
-          <p>The authors also report a 7% increase in the share of households reporting non-farm activities between survey waves. This is the paper's reported percentage change; it is not restated here as a seven-percentage-point change.</p>
+          <p>The authors also report a 7% increase in the share of households reporting non-farm activities between survey waves. This is the paper’s reported percentage change; it is not restated here as a seven-percentage-point change.</p>
         </Section>
 
         <Section title="4. Livelihood portfolios changed across places">
@@ -243,7 +242,7 @@ export default function LivelihoodDiversityNote002() {
           <div className="mt-5 rounded-2xl border border-slate-200 p-6">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800">SkillVault · Hypothesis 02</p>
             <h3 className="mt-2 text-xl font-semibold text-slate-950">Represent changing work portfolios.</h3>
-            <p className="mt-3 text-sm leading-7 text-slate-700">A flexible profile that records evidence across service categories may represent informal workers' changing work histories more accurately than a single occupation label.</p>
+            <p className="mt-3 text-sm leading-7 text-slate-700">A flexible profile that records evidence across service categories may represent informal workers’ changing work histories more accurately than a single occupation label.</p>
           </div>
           <p>Both are unvalidated hypotheses. User discovery, usability, fairness, data burden, privacy and outcome testing are required before product claims are made.</p>
         </Section>
@@ -276,6 +275,6 @@ export default function LivelihoodDiversityNote002() {
           <p className="mt-4">Research note status: analysis of published literature. This is not original empirical research by Asili Tech or a claim of validated product impact.</p>
         </footer>
       </article>
-    </main>
+    </div>
   );
 }
